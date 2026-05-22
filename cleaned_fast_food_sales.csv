@@ -1,0 +1,1001 @@
+order_id,date,item_name,item_type,item_price,quantity,transaction_amount,transaction_type,received_by,time_of_sale,year,month,day,day_name,revenue
+1,03-07-2022,Aalopuri,Fastfood,20,13,260,,Mr.,Night,2022,7,3,Sunday,260
+2,23-08-2022,Vadapav,Fastfood,20,15,300,Cash,Mr.,Afternoon,2022,8,23,Tuesday,300
+3,20-11-2022,Vadapav,Fastfood,20,1,20,Cash,Mr.,Afternoon,2022,11,20,Sunday,20
+4,03-02-2023,Sugarcane juice,Beverages,25,6,150,Online,Mr.,Night,2023,2,3,Friday,150
+5,02-10-2022,Sugarcane juice,Beverages,25,8,200,Online,Mr.,Evening,2022,10,2,Sunday,200
+6,14-11-2022,Vadapav,Fastfood,20,10,200,Cash,Mr.,Evening,2022,11,14,Monday,200
+7,03-05-2022,Sugarcane juice,Beverages,25,9,225,Cash,Mr.,Evening,2022,5,3,Tuesday,225
+8,22-12-2022,Panipuri,Fastfood,20,14,280,Online,Mr.,Night,2022,12,22,Thursday,280
+9,10-06-2022,Panipuri,Fastfood,20,1,20,Cash,Mrs.,Morning,2022,6,10,Friday,20
+10,16-09-2022,Panipuri,Fastfood,20,5,100,Online,Mr.,Afternoon,2022,9,16,Friday,100
+11,01-12-2022,Frankie,Fastfood,50,8,400,Online,Mrs.,Afternoon,2022,12,1,Thursday,400
+12,12-07-2022,Vadapav,Fastfood,20,8,160,Online,Mrs.,Night,2022,7,12,Tuesday,160
+13,22-12-2022,Panipuri,Fastfood,20,9,180,Online,Mrs.,Afternoon,2022,12,22,Thursday,180
+14,25-11-2022,Frankie,Fastfood,50,4,200,Online,Mr.,Morning,2022,11,25,Friday,200
+15,03-02-2023,Aalopuri,Fastfood,20,3,60,Cash,Mrs.,Evening,2023,2,3,Friday,60
+16,14-04-2022,Sandwich,Fastfood,60,11,660,Cash,Mrs.,Midnight,2022,4,14,Thursday,660
+17,16-10-2022,Panipuri,Fastfood,20,11,220,Cash,Mrs.,Morning,2022,10,16,Sunday,220
+18,05-11-2022,Panipuri,Fastfood,20,10,200,Cash,Mrs.,Night,2022,11,5,Saturday,200
+19,22-08-2022,Panipuri,Fastfood,20,11,220,Cash,Mrs.,Night,2022,8,22,Monday,220
+20,15-09-2022,Cold coffee,Beverages,40,10,400,Online,Mr.,Night,2022,9,15,Thursday,400
+21,21-12-2022,Cold coffee,Beverages,40,15,600,Cash,Mr.,Evening,2022,12,21,Wednesday,600
+22,04-10-2022,Sugarcane juice,Beverages,25,12,300,Online,Mr.,Evening,2022,10,4,Tuesday,300
+23,26-05-2022,Sandwich,Fastfood,60,3,180,Online,Mr.,Midnight,2022,5,26,Thursday,180
+24,11-02-2023,Sugarcane juice,Beverages,25,10,250,Online,Mr.,Afternoon,2023,2,11,Saturday,250
+25,31-08-2022,Sandwich,Fastfood,60,1,60,Online,Mrs.,Evening,2022,8,31,Wednesday,60
+26,18-08-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mr.,Afternoon,2022,8,18,Thursday,100
+27,12-10-2022,Cold coffee,Beverages,40,11,440,Online,Mrs.,Afternoon,2022,10,12,Wednesday,440
+28,06-01-2023,Cold coffee,Beverages,40,10,400,Online,Mrs.,Afternoon,2023,1,6,Friday,400
+29,10-02-2023,Sugarcane juice,Beverages,25,9,225,Online,Mr.,Afternoon,2023,2,10,Friday,225
+30,28-01-2023,Frankie,Fastfood,50,2,100,Cash,Mrs.,Night,2023,1,28,Saturday,100
+31,14-09-2022,Cold coffee,Beverages,40,13,520,Online,Mrs.,Evening,2022,9,14,Wednesday,520
+32,06-05-2022,Aalopuri,Fastfood,20,4,80,Online,Mr.,Morning,2022,5,6,Friday,80
+33,05-02-2023,Aalopuri,Fastfood,20,13,260,Online,Mr.,Night,2023,2,5,Sunday,260
+34,04-02-2023,Frankie,Fastfood,50,12,600,Online,Mrs.,Evening,2023,2,4,Saturday,600
+35,22-05-2022,Vadapav,Fastfood,20,8,160,Cash,Mr.,Morning,2022,5,22,Sunday,160
+36,02-07-2022,Cold coffee,Beverages,40,10,400,Online,Mr.,Afternoon,2022,7,2,Saturday,400
+37,05-01-2023,Frankie,Fastfood,50,10,500,Cash,Mr.,Night,2023,1,5,Thursday,500
+38,08-03-2023,Panipuri,Fastfood,20,12,240,Online,Mrs.,Night,2023,3,8,Wednesday,240
+39,14-05-2022,Vadapav,Fastfood,20,2,40,Online,Mr.,Evening,2022,5,14,Saturday,40
+40,05-02-2023,Sandwich,Fastfood,60,5,300,Online,Mrs.,Night,2023,2,5,Sunday,300
+41,13-11-2022,Cold coffee,Beverages,40,11,440,Online,Mr.,Afternoon,2022,11,13,Sunday,440
+42,09-05-2022,Aalopuri,Fastfood,20,8,160,Online,Mrs.,Night,2022,5,9,Monday,160
+43,26-05-2022,Vadapav,Fastfood,20,1,20,Cash,Mr.,Night,2022,5,26,Thursday,20
+44,28-08-2022,Cold coffee,Beverages,40,12,480,Cash,Mr.,Evening,2022,8,28,Sunday,480
+45,15-08-2022,Sugarcane juice,Beverages,25,6,150,Cash,Mrs.,Afternoon,2022,8,15,Monday,150
+46,07-05-2022,Vadapav,Fastfood,20,7,140,Cash,Mr.,Evening,2022,5,7,Saturday,140
+47,10-07-2022,Sandwich,Fastfood,60,7,420,Cash,Mr.,Morning,2022,7,10,Sunday,420
+48,23-02-2023,Sandwich,Fastfood,60,14,840,Online,Mr.,Afternoon,2023,2,23,Thursday,840
+49,06-11-2022,Frankie,Fastfood,50,4,200,Online,Mrs.,Morning,2022,11,6,Sunday,200
+50,02-11-2022,Vadapav,Fastfood,20,8,160,Cash,Mrs.,Midnight,2022,11,2,Wednesday,160
+51,16-05-2022,Frankie,Fastfood,50,15,750,Online,Mrs.,Morning,2022,5,16,Monday,750
+52,16-03-2023,Sugarcane juice,Beverages,25,12,300,Cash,Mrs.,Midnight,2023,3,16,Thursday,300
+53,26-07-2022,Aalopuri,Fastfood,20,13,260,Cash,Mr.,Afternoon,2022,7,26,Tuesday,260
+54,28-12-2022,Panipuri,Fastfood,20,14,280,Online,Mrs.,Morning,2022,12,28,Wednesday,280
+55,07-05-2022,Sandwich,Fastfood,60,10,600,Cash,Mr.,Night,2022,5,7,Saturday,600
+56,23-11-2022,Panipuri,Fastfood,20,11,220,Cash,Mrs.,Midnight,2022,11,23,Wednesday,220
+57,04-08-2022,Panipuri,Fastfood,20,14,280,Online,Mrs.,Morning,2022,8,4,Thursday,280
+58,03-02-2023,Vadapav,Fastfood,20,6,120,Online,Mrs.,Morning,2023,2,3,Friday,120
+59,01-07-2022,Vadapav,Fastfood,20,5,100,Cash,Mr.,Morning,2022,7,1,Friday,100
+60,11-06-2022,Cold coffee,Beverages,40,2,80,Online,Mr.,Night,2022,6,11,Saturday,80
+61,25-12-2022,Vadapav,Fastfood,20,14,280,Cash,Mrs.,Afternoon,2022,12,25,Sunday,280
+62,17-10-2022,Sugarcane juice,Beverages,25,3,75,Cash,Mr.,Afternoon,2022,10,17,Monday,75
+63,01-12-2022,Sandwich,Fastfood,60,7,420,Online,Mrs.,Morning,2022,12,1,Thursday,420
+64,09-12-2022,Cold coffee,Beverages,40,1,40,Cash,Mr.,Morning,2022,12,9,Friday,40
+65,25-07-2022,Aalopuri,Fastfood,20,4,80,Cash,Mr.,Morning,2022,7,25,Monday,80
+66,05-04-2022,Frankie,Fastfood,50,2,100,Cash,Mrs.,Morning,2022,4,5,Tuesday,100
+67,15-05-2022,Aalopuri,Fastfood,20,9,180,Cash,Mr.,Midnight,2022,5,15,Sunday,180
+68,17-12-2022,Cold coffee,Beverages,40,2,80,Cash,Mr.,Night,2022,12,17,Saturday,80
+69,10-01-2023,Vadapav,Fastfood,20,7,140,Cash,Mr.,Midnight,2023,1,10,Tuesday,140
+70,09-05-2022,Cold coffee,Beverages,40,14,560,Cash,Mrs.,Morning,2022,5,9,Monday,560
+71,05-12-2022,Cold coffee,Beverages,40,6,240,Online,Mr.,Night,2022,12,5,Monday,240
+72,09-03-2023,Frankie,Fastfood,50,13,650,Online,Mr.,Afternoon,2023,3,9,Thursday,650
+73,29-07-2022,Panipuri,Fastfood,20,5,100,Cash,Mr.,Midnight,2022,7,29,Friday,100
+74,15-08-2022,Cold coffee,Beverages,40,10,400,Online,Mrs.,Evening,2022,8,15,Monday,400
+75,02-02-2023,Cold coffee,Beverages,40,6,240,Online,Mrs.,Afternoon,2023,2,2,Thursday,240
+76,17-08-2022,Vadapav,Fastfood,20,9,180,Online,Mr.,Morning,2022,8,17,Wednesday,180
+77,04-02-2023,Sugarcane juice,Beverages,25,12,300,Cash,Mrs.,Midnight,2023,2,4,Saturday,300
+78,01-10-2022,Vadapav,Fastfood,20,4,80,Cash,Mrs.,Evening,2022,10,1,Saturday,80
+79,05-11-2022,Panipuri,Fastfood,20,6,120,Online,Mr.,Night,2022,11,5,Saturday,120
+80,24-05-2022,Frankie,Fastfood,50,13,650,Cash,Mr.,Evening,2022,5,24,Tuesday,650
+81,19-11-2022,Frankie,Fastfood,50,12,600,Online,Mrs.,Night,2022,11,19,Saturday,600
+82,17-07-2022,Frankie,Fastfood,50,3,150,Online,Mrs.,Evening,2022,7,17,Sunday,150
+83,13-11-2022,Frankie,Fastfood,50,11,550,Online,Mr.,Evening,2022,11,13,Sunday,550
+84,03-03-2023,Panipuri,Fastfood,20,13,260,Cash,Mr.,Midnight,2023,3,3,Friday,260
+85,19-08-2022,Aalopuri,Fastfood,20,3,60,Online,Mrs.,Night,2022,8,19,Friday,60
+86,09-03-2023,Aalopuri,Fastfood,20,15,300,Cash,Mr.,Morning,2023,3,9,Thursday,300
+87,29-05-2022,Aalopuri,Fastfood,20,8,160,Cash,Mr.,Night,2022,5,29,Sunday,160
+88,07-07-2022,Cold coffee,Beverages,40,10,400,Cash,Mr.,Evening,2022,7,7,Thursday,400
+89,23-12-2022,Aalopuri,Fastfood,20,14,280,Cash,Mr.,Evening,2022,12,23,Friday,280
+90,29-10-2022,Vadapav,Fastfood,20,15,300,Online,Mr.,Night,2022,10,29,Saturday,300
+91,22-03-2023,Cold coffee,Beverages,40,6,240,Online,Mrs.,Evening,2023,3,22,Wednesday,240
+92,13-05-2022,Aalopuri,Fastfood,20,15,300,Cash,Mr.,Afternoon,2022,5,13,Friday,300
+93,03-07-2022,Cold coffee,Beverages,40,2,80,Online,Mrs.,Midnight,2022,7,3,Sunday,80
+94,14-09-2022,Aalopuri,Fastfood,20,15,300,Online,Mrs.,Night,2022,9,14,Wednesday,300
+95,12-05-2022,Sugarcane juice,Beverages,25,8,200,Online,Mr.,Night,2022,5,12,Thursday,200
+96,22-08-2022,Sandwich,Fastfood,60,15,900,Online,Mr.,Morning,2022,8,22,Monday,900
+97,29-03-2023,Cold coffee,Beverages,40,13,520,Online,Mr.,Evening,2023,3,29,Wednesday,520
+98,24-12-2022,Vadapav,Fastfood,20,1,20,Online,Mr.,Morning,2022,12,24,Saturday,20
+99,11-09-2022,Sugarcane juice,Beverages,25,3,75,Cash,Mr.,Evening,2022,9,11,Sunday,75
+100,08-05-2022,Panipuri,Fastfood,20,11,220,Cash,Mr.,Morning,2022,5,8,Sunday,220
+101,26-03-2023,Vadapav,Fastfood,20,3,60,Online,Mrs.,Morning,2023,3,26,Sunday,60
+102,13-03-2023,Cold coffee,Beverages,40,14,560,Cash,Mr.,Morning,2023,3,13,Monday,560
+103,14-03-2023,Cold coffee,Beverages,40,8,320,Online,Mrs.,Midnight,2023,3,14,Tuesday,320
+104,27-10-2022,Cold coffee,Beverages,40,13,520,Online,Mr.,Morning,2022,10,27,Thursday,520
+105,25-01-2023,Panipuri,Fastfood,20,8,160,Cash,Mrs.,Evening,2023,1,25,Wednesday,160
+106,25-02-2023,Frankie,Fastfood,50,9,450,Cash,Mrs.,Evening,2023,2,25,Saturday,450
+107,07-02-2023,Sandwich,Fastfood,60,4,240,Online,Mr.,Afternoon,2023,2,7,Tuesday,240
+108,06-08-2022,Panipuri,Fastfood,20,5,100,Online,Mr.,Afternoon,2022,8,6,Saturday,100
+109,08-08-2022,Cold coffee,Beverages,40,12,480,Online,Mr.,Afternoon,2022,8,8,Monday,480
+110,16-11-2022,Panipuri,Fastfood,20,2,40,Online,Mrs.,Morning,2022,11,16,Wednesday,40
+111,04-09-2022,Sandwich,Fastfood,60,8,480,Cash,Mrs.,Midnight,2022,9,4,Sunday,480
+112,24-02-2023,Sandwich,Fastfood,60,7,420,Cash,Mr.,Morning,2023,2,24,Friday,420
+113,12-12-2022,Aalopuri,Fastfood,20,8,160,Cash,Mr.,Afternoon,2022,12,12,Monday,160
+114,14-08-2022,Aalopuri,Fastfood,20,10,200,Online,Mr.,Afternoon,2022,8,14,Sunday,200
+115,12-01-2023,Aalopuri,Fastfood,20,13,260,Online,Mr.,Evening,2023,1,12,Thursday,260
+116,26-08-2022,Sugarcane juice,Beverages,25,13,325,Cash,Mr.,Evening,2022,8,26,Friday,325
+117,09-03-2023,Frankie,Fastfood,50,7,350,Online,Mrs.,Evening,2023,3,9,Thursday,350
+118,06-07-2022,Sandwich,Fastfood,60,1,60,Online,Mr.,Midnight,2022,7,6,Wednesday,60
+119,12-05-2022,Panipuri,Fastfood,20,10,200,Cash,Mr.,Evening,2022,5,12,Thursday,200
+120,10-07-2022,Frankie,Fastfood,50,2,100,Cash,Mrs.,Evening,2022,7,10,Sunday,100
+121,26-08-2022,Cold coffee,Beverages,40,8,320,Cash,Mr.,Afternoon,2022,8,26,Friday,320
+122,24-04-2022,Panipuri,Fastfood,20,3,60,Cash,Mrs.,Night,2022,4,24,Sunday,60
+123,09-06-2022,Cold coffee,Beverages,40,6,240,Online,Mr.,Evening,2022,6,9,Thursday,240
+124,14-10-2022,Sugarcane juice,Beverages,25,13,325,Online,Mrs.,Evening,2022,10,14,Friday,325
+125,10-04-2022,Vadapav,Fastfood,20,7,140,Cash,Mrs.,Midnight,2022,4,10,Sunday,140
+126,08-04-2022,Panipuri,Fastfood,20,11,220,Online,Mrs.,Night,2022,4,8,Friday,220
+127,03-12-2022,Aalopuri,Fastfood,20,1,20,Online,Mrs.,Morning,2022,12,3,Saturday,20
+128,07-08-2022,Vadapav,Fastfood,20,11,220,Online,Mr.,Midnight,2022,8,7,Sunday,220
+129,19-10-2022,Panipuri,Fastfood,20,13,260,Cash,Mrs.,Morning,2022,10,19,Wednesday,260
+130,28-12-2022,Sugarcane juice,Beverages,25,7,175,Cash,Mr.,Night,2022,12,28,Wednesday,175
+131,19-01-2023,Sandwich,Fastfood,60,8,480,Cash,Mr.,Night,2023,1,19,Thursday,480
+132,05-12-2022,Vadapav,Fastfood,20,4,80,Online,Mrs.,Night,2022,12,5,Monday,80
+133,20-12-2022,Aalopuri,Fastfood,20,5,100,Online,Mr.,Midnight,2022,12,20,Tuesday,100
+134,17-07-2022,Aalopuri,Fastfood,20,12,240,Online,Mrs.,Night,2022,7,17,Sunday,240
+135,14-01-2023,Aalopuri,Fastfood,20,8,160,Online,Mr.,Midnight,2023,1,14,Saturday,160
+136,24-08-2022,Aalopuri,Fastfood,20,15,300,Online,Mr.,Morning,2022,8,24,Wednesday,300
+137,19-03-2023,Sugarcane juice,Beverages,25,6,150,Online,Mr.,Afternoon,2023,3,19,Sunday,150
+138,01-09-2022,Sandwich,Fastfood,60,15,900,Online,Mr.,Night,2022,9,1,Thursday,900
+139,26-02-2023,Frankie,Fastfood,50,11,550,Online,Mrs.,Night,2023,2,26,Sunday,550
+140,12-06-2022,Frankie,Fastfood,50,13,650,Cash,Mr.,Night,2022,6,12,Sunday,650
+141,15-06-2022,Aalopuri,Fastfood,20,4,80,Cash,Mr.,Evening,2022,6,15,Wednesday,80
+142,30-12-2022,Sugarcane juice,Beverages,25,12,300,Cash,Mrs.,Morning,2022,12,30,Friday,300
+143,18-09-2022,Frankie,Fastfood,50,8,400,Cash,Mrs.,Afternoon,2022,9,18,Sunday,400
+144,17-11-2022,Panipuri,Fastfood,20,10,200,Cash,Mrs.,Evening,2022,11,17,Thursday,200
+145,09-10-2022,Sandwich,Fastfood,60,14,840,Online,Mr.,Morning,2022,10,9,Sunday,840
+146,28-10-2022,Frankie,Fastfood,50,4,200,Online,Mrs.,Afternoon,2022,10,28,Friday,200
+147,17-05-2022,Panipuri,Fastfood,20,7,140,Online,Mr.,Evening,2022,5,17,Tuesday,140
+148,19-03-2023,Sandwich,Fastfood,60,13,780,Online,Mr.,Evening,2023,3,19,Sunday,780
+149,09-08-2022,Sandwich,Fastfood,60,7,420,Online,Mr.,Morning,2022,8,9,Tuesday,420
+150,30-01-2023,Cold coffee,Beverages,40,14,560,Cash,Mr.,Afternoon,2023,1,30,Monday,560
+151,10-07-2022,Frankie,Fastfood,50,13,650,Online,Mrs.,Morning,2022,7,10,Sunday,650
+152,24-10-2022,Cold coffee,Beverages,40,9,360,Online,Mr.,Afternoon,2022,10,24,Monday,360
+153,21-07-2022,Panipuri,Fastfood,20,1,20,Cash,Mrs.,Evening,2022,7,21,Thursday,20
+154,13-12-2022,Vadapav,Fastfood,20,3,60,Cash,Mr.,Night,2022,12,13,Tuesday,60
+155,07-02-2023,Sugarcane juice,Beverages,25,10,250,Cash,Mrs.,Evening,2023,2,7,Tuesday,250
+156,25-03-2023,Panipuri,Fastfood,20,14,280,Cash,Mr.,Midnight,2023,3,25,Saturday,280
+157,24-02-2023,Frankie,Fastfood,50,7,350,Online,Mrs.,Midnight,2023,2,24,Friday,350
+158,16-05-2022,Aalopuri,Fastfood,20,2,40,Online,Mr.,Midnight,2022,5,16,Monday,40
+159,03-10-2022,Sugarcane juice,Beverages,25,1,25,Online,Mrs.,Afternoon,2022,10,3,Monday,25
+160,23-07-2022,Vadapav,Fastfood,20,10,200,Online,Mr.,Night,2022,7,23,Saturday,200
+161,19-01-2023,Sugarcane juice,Beverages,25,12,300,Cash,Mr.,Evening,2023,1,19,Thursday,300
+162,07-05-2022,Aalopuri,Fastfood,20,11,220,Cash,Mr.,Midnight,2022,5,7,Saturday,220
+163,06-01-2023,Frankie,Fastfood,50,6,300,Online,Mrs.,Midnight,2023,1,6,Friday,300
+164,10-08-2022,Sugarcane juice,Beverages,25,7,175,Online,Mr.,Afternoon,2022,8,10,Wednesday,175
+165,05-01-2023,Sandwich,Fastfood,60,11,660,Cash,Mr.,Midnight,2023,1,5,Thursday,660
+166,01-06-2022,Panipuri,Fastfood,20,6,120,Cash,Mrs.,Evening,2022,6,1,Wednesday,120
+167,23-02-2023,Cold coffee,Beverages,40,6,240,Cash,Mrs.,Morning,2023,2,23,Thursday,240
+168,19-04-2022,Sandwich,Fastfood,60,4,240,Cash,Mrs.,Midnight,2022,4,19,Tuesday,240
+169,20-06-2022,Vadapav,Fastfood,20,6,120,Cash,Mr.,Morning,2022,6,20,Monday,120
+170,13-02-2023,Aalopuri,Fastfood,20,6,120,Cash,Mrs.,Afternoon,2023,2,13,Monday,120
+171,02-03-2023,Vadapav,Fastfood,20,11,220,Cash,Mrs.,Midnight,2023,3,2,Thursday,220
+172,27-08-2022,Sugarcane juice,Beverages,25,6,150,Online,Mrs.,Night,2022,8,27,Saturday,150
+173,20-01-2023,Cold coffee,Beverages,40,2,80,Online,Mr.,Night,2023,1,20,Friday,80
+174,03-09-2022,Aalopuri,Fastfood,20,2,40,Online,Mr.,Evening,2022,9,3,Saturday,40
+175,17-10-2022,Frankie,Fastfood,50,12,600,Cash,Mrs.,Afternoon,2022,10,17,Monday,600
+176,04-08-2022,Panipuri,Fastfood,20,1,20,Cash,Mrs.,Midnight,2022,8,4,Thursday,20
+177,21-07-2022,Panipuri,Fastfood,20,11,220,Online,Mrs.,Morning,2022,7,21,Thursday,220
+178,09-12-2022,Aalopuri,Fastfood,20,2,40,Cash,Mrs.,Morning,2022,12,9,Friday,40
+179,03-03-2023,Sugarcane juice,Beverages,25,5,125,Cash,Mrs.,Midnight,2023,3,3,Friday,125
+180,01-12-2022,Vadapav,Fastfood,20,6,120,Online,Mrs.,Afternoon,2022,12,1,Thursday,120
+181,09-06-2022,Cold coffee,Beverages,40,7,280,Cash,Mrs.,Night,2022,6,9,Thursday,280
+182,02-07-2022,Cold coffee,Beverages,40,1,40,Cash,Mr.,Midnight,2022,7,2,Saturday,40
+183,10-07-2022,Sugarcane juice,Beverages,25,5,125,Cash,Mrs.,Midnight,2022,7,10,Sunday,125
+184,03-01-2023,Cold coffee,Beverages,40,8,320,Cash,Mr.,Night,2023,1,3,Tuesday,320
+185,13-01-2023,Sugarcane juice,Beverages,25,15,375,Cash,Mr.,Night,2023,1,13,Friday,375
+186,15-03-2023,Frankie,Fastfood,50,2,100,Online,Mr.,Afternoon,2023,3,15,Wednesday,100
+187,11-10-2022,Aalopuri,Fastfood,20,15,300,Cash,Mrs.,Morning,2022,10,11,Tuesday,300
+188,28-12-2022,Panipuri,Fastfood,20,14,280,Cash,Mrs.,Night,2022,12,28,Wednesday,280
+189,08-02-2023,Vadapav,Fastfood,20,12,240,Online,Mr.,Afternoon,2023,2,8,Wednesday,240
+190,26-04-2022,Cold coffee,Beverages,40,1,40,Online,Mr.,Evening,2022,4,26,Tuesday,40
+191,20-05-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mrs.,Morning,2022,5,20,Friday,350
+192,26-10-2022,Vadapav,Fastfood,20,2,40,Online,Mr.,Night,2022,10,26,Wednesday,40
+193,05-02-2023,Cold coffee,Beverages,40,15,600,Online,Mrs.,Midnight,2023,2,5,Sunday,600
+194,15-12-2022,Vadapav,Fastfood,20,4,80,Cash,Mrs.,Morning,2022,12,15,Thursday,80
+195,23-04-2022,Sandwich,Fastfood,60,4,240,Cash,Mrs.,Night,2022,4,23,Saturday,240
+196,25-06-2022,Sandwich,Fastfood,60,3,180,Cash,Mr.,Evening,2022,6,25,Saturday,180
+197,08-11-2022,Panipuri,Fastfood,20,10,200,Cash,Mrs.,Midnight,2022,11,8,Tuesday,200
+198,05-01-2023,Frankie,Fastfood,50,15,750,Cash,Mr.,Morning,2023,1,5,Thursday,750
+199,01-02-2023,Frankie,Fastfood,50,6,300,Online,Mrs.,Morning,2023,2,1,Wednesday,300
+200,25-12-2022,Cold coffee,Beverages,40,10,400,Cash,Mrs.,Morning,2022,12,25,Sunday,400
+201,30-06-2022,Panipuri,Fastfood,20,8,160,Cash,Mr.,Morning,2022,6,30,Thursday,160
+202,21-09-2022,Aalopuri,Fastfood,20,9,180,Cash,Mr.,Afternoon,2022,9,21,Wednesday,180
+203,11-04-2022,Vadapav,Fastfood,20,6,120,Online,Mrs.,Midnight,2022,4,11,Monday,120
+204,24-10-2022,Cold coffee,Beverages,40,7,280,Cash,Mrs.,Evening,2022,10,24,Monday,280
+205,17-10-2022,Vadapav,Fastfood,20,4,80,Cash,Mr.,Afternoon,2022,10,17,Monday,80
+206,27-07-2022,Aalopuri,Fastfood,20,4,80,Cash,Mr.,Night,2022,7,27,Wednesday,80
+207,20-02-2023,Cold coffee,Beverages,40,8,320,Online,Mrs.,Evening,2023,2,20,Monday,320
+208,26-08-2022,Cold coffee,Beverages,40,13,520,Cash,Mrs.,Midnight,2022,8,26,Friday,520
+209,04-12-2022,Aalopuri,Fastfood,20,2,40,Cash,Mr.,Night,2022,12,4,Sunday,40
+210,02-01-2023,Sugarcane juice,Beverages,25,15,375,Cash,Mr.,Night,2023,1,2,Monday,375
+211,18-04-2022,Aalopuri,Fastfood,20,12,240,Cash,Mr.,Morning,2022,4,18,Monday,240
+212,05-05-2022,Cold coffee,Beverages,40,12,480,Online,Mrs.,Morning,2022,5,5,Thursday,480
+213,29-09-2022,Vadapav,Fastfood,20,3,60,Online,Mrs.,Midnight,2022,9,29,Thursday,60
+214,03-12-2022,Sugarcane juice,Beverages,25,14,350,Online,Mr.,Evening,2022,12,3,Saturday,350
+215,10-12-2022,Sugarcane juice,Beverages,25,7,175,Online,Mrs.,Morning,2022,12,10,Saturday,175
+216,07-03-2023,Panipuri,Fastfood,20,9,180,Cash,Mrs.,Afternoon,2023,3,7,Tuesday,180
+217,23-03-2023,Cold coffee,Beverages,40,10,400,Cash,Mr.,Morning,2023,3,23,Thursday,400
+218,23-12-2022,Cold coffee,Beverages,40,13,520,Online,Mrs.,Midnight,2022,12,23,Friday,520
+219,01-10-2022,Aalopuri,Fastfood,20,9,180,Cash,Mrs.,Evening,2022,10,1,Saturday,180
+220,13-05-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mr.,Afternoon,2022,5,13,Friday,25
+221,26-03-2023,Sandwich,Fastfood,60,1,60,Online,Mr.,Evening,2023,3,26,Sunday,60
+222,11-09-2022,Sandwich,Fastfood,60,6,360,Cash,Mrs.,Morning,2022,9,11,Sunday,360
+223,21-09-2022,Panipuri,Fastfood,20,13,260,Online,Mr.,Night,2022,9,21,Wednesday,260
+224,23-03-2023,Sugarcane juice,Beverages,25,14,350,Cash,Mr.,Afternoon,2023,3,23,Thursday,350
+225,16-03-2023,Frankie,Fastfood,50,11,550,Cash,Mrs.,Evening,2023,3,16,Thursday,550
+226,12-12-2022,Aalopuri,Fastfood,20,13,260,Online,Mrs.,Afternoon,2022,12,12,Monday,260
+227,17-11-2022,Cold coffee,Beverages,40,5,200,Cash,Mrs.,Afternoon,2022,11,17,Thursday,200
+228,05-11-2022,Panipuri,Fastfood,20,8,160,Online,Mr.,Night,2022,11,5,Saturday,160
+229,15-12-2022,Panipuri,Fastfood,20,7,140,Online,Mr.,Evening,2022,12,15,Thursday,140
+230,16-04-2022,Frankie,Fastfood,50,6,300,Online,Mr.,Afternoon,2022,4,16,Saturday,300
+231,16-04-2022,Sugarcane juice,Beverages,25,3,75,Online,Mr.,Night,2022,4,16,Saturday,75
+232,23-04-2022,Vadapav,Fastfood,20,13,260,Cash,Mrs.,Night,2022,4,23,Saturday,260
+233,31-07-2022,Panipuri,Fastfood,20,5,100,Cash,Mr.,Morning,2022,7,31,Sunday,100
+234,27-07-2022,Panipuri,Fastfood,20,10,200,Cash,Mr.,Midnight,2022,7,27,Wednesday,200
+235,29-11-2022,Sandwich,Fastfood,60,10,600,Cash,Mrs.,Afternoon,2022,11,29,Tuesday,600
+236,26-06-2022,Vadapav,Fastfood,20,12,240,Cash,Mrs.,Evening,2022,6,26,Sunday,240
+237,08-11-2022,Panipuri,Fastfood,20,13,260,Cash,Mrs.,Midnight,2022,11,8,Tuesday,260
+238,26-04-2022,Vadapav,Fastfood,20,13,260,Cash,Mr.,Morning,2022,4,26,Tuesday,260
+239,04-12-2022,Frankie,Fastfood,50,4,200,Online,Mr.,Evening,2022,12,4,Sunday,200
+240,11-12-2022,Sandwich,Fastfood,60,10,600,Cash,Mrs.,Morning,2022,12,11,Sunday,600
+241,06-06-2022,Sugarcane juice,Beverages,25,2,50,Cash,Mr.,Afternoon,2022,6,6,Monday,50
+242,23-12-2022,Cold coffee,Beverages,40,4,160,Online,Mrs.,Midnight,2022,12,23,Friday,160
+243,12-11-2022,Panipuri,Fastfood,20,5,100,Cash,Mrs.,Midnight,2022,11,12,Saturday,100
+244,22-11-2022,Sandwich,Fastfood,60,10,600,Online,Mrs.,Midnight,2022,11,22,Tuesday,600
+245,03-10-2022,Vadapav,Fastfood,20,2,40,Cash,Mrs.,Morning,2022,10,3,Monday,40
+246,16-11-2022,Vadapav,Fastfood,20,10,200,Cash,Mr.,Afternoon,2022,11,16,Wednesday,200
+247,03-10-2022,Sugarcane juice,Beverages,25,6,150,Cash,Mr.,Midnight,2022,10,3,Monday,150
+248,17-04-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Midnight,2022,4,17,Sunday,250
+249,26-10-2022,Sugarcane juice,Beverages,25,3,75,Online,Mrs.,Afternoon,2022,10,26,Wednesday,75
+250,15-11-2022,Sugarcane juice,Beverages,25,6,150,Online,Mrs.,Midnight,2022,11,15,Tuesday,150
+251,21-12-2022,Cold coffee,Beverages,40,13,520,Online,Mrs.,Afternoon,2022,12,21,Wednesday,520
+252,26-03-2023,Vadapav,Fastfood,20,8,160,Online,Mr.,Midnight,2023,3,26,Sunday,160
+253,18-06-2022,Sugarcane juice,Beverages,25,13,325,Online,Mr.,Afternoon,2022,6,18,Saturday,325
+254,09-10-2022,Cold coffee,Beverages,40,12,480,Online,Mrs.,Afternoon,2022,10,9,Sunday,480
+255,30-04-2022,Vadapav,Fastfood,20,7,140,Online,Mrs.,Afternoon,2022,4,30,Saturday,140
+256,16-03-2023,Aalopuri,Fastfood,20,3,60,Online,Mrs.,Midnight,2023,3,16,Thursday,60
+257,03-01-2023,Sandwich,Fastfood,60,10,600,Cash,Mrs.,Midnight,2023,1,3,Tuesday,600
+258,06-09-2022,Vadapav,Fastfood,20,14,280,Cash,Mr.,Midnight,2022,9,6,Tuesday,280
+259,18-11-2022,Sandwich,Fastfood,60,4,240,Online,Mr.,Morning,2022,11,18,Friday,240
+260,10-09-2022,Sugarcane juice,Beverages,25,2,50,Online,Mrs.,Night,2022,9,10,Saturday,50
+261,11-01-2023,Frankie,Fastfood,50,9,450,Cash,Mrs.,Midnight,2023,1,11,Wednesday,450
+262,05-03-2023,Vadapav,Fastfood,20,5,100,Cash,Mrs.,Evening,2023,3,5,Sunday,100
+263,19-06-2022,Panipuri,Fastfood,20,2,40,Cash,Mr.,Evening,2022,6,19,Sunday,40
+264,18-07-2022,Sugarcane juice,Beverages,25,12,300,Online,Mr.,Morning,2022,7,18,Monday,300
+265,15-08-2022,Vadapav,Fastfood,20,6,120,Cash,Mr.,Midnight,2022,8,15,Monday,120
+266,02-10-2022,Frankie,Fastfood,50,10,500,Online,Mrs.,Night,2022,10,2,Sunday,500
+267,05-03-2023,Vadapav,Fastfood,20,1,20,Cash,Mr.,Morning,2023,3,5,Sunday,20
+268,05-02-2023,Cold coffee,Beverages,40,12,480,Cash,Mrs.,Midnight,2023,2,5,Sunday,480
+269,22-12-2022,Panipuri,Fastfood,20,2,40,Cash,Mrs.,Midnight,2022,12,22,Thursday,40
+270,07-09-2022,Sandwich,Fastfood,60,13,780,Cash,Mr.,Evening,2022,9,7,Wednesday,780
+271,03-05-2022,Vadapav,Fastfood,20,13,260,Cash,Mr.,Evening,2022,5,3,Tuesday,260
+272,29-07-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Night,2022,7,29,Friday,250
+273,15-08-2022,Panipuri,Fastfood,20,15,300,Cash,Mr.,Midnight,2022,8,15,Monday,300
+274,04-01-2023,Sugarcane juice,Beverages,25,10,250,Online,Mr.,Night,2023,1,4,Wednesday,250
+275,04-02-2023,Vadapav,Fastfood,20,15,300,Online,Mr.,Night,2023,2,4,Saturday,300
+276,30-09-2022,Sugarcane juice,Beverages,25,6,150,Cash,Mr.,Midnight,2022,9,30,Friday,150
+277,08-12-2022,Cold coffee,Beverages,40,13,520,Cash,Mrs.,Midnight,2022,12,8,Thursday,520
+278,19-06-2022,Frankie,Fastfood,50,6,300,Online,Mrs.,Night,2022,6,19,Sunday,300
+279,14-09-2022,Vadapav,Fastfood,20,15,300,Cash,Mrs.,Afternoon,2022,9,14,Wednesday,300
+280,09-10-2022,Panipuri,Fastfood,20,14,280,Online,Mrs.,Evening,2022,10,9,Sunday,280
+281,09-08-2022,Sandwich,Fastfood,60,3,180,Cash,Mrs.,Afternoon,2022,8,9,Tuesday,180
+282,16-05-2022,Vadapav,Fastfood,20,13,260,Cash,Mrs.,Morning,2022,5,16,Monday,260
+283,02-07-2022,Panipuri,Fastfood,20,2,40,Cash,Mrs.,Midnight,2022,7,2,Saturday,40
+284,29-01-2023,Frankie,Fastfood,50,7,350,Cash,Mr.,Afternoon,2023,1,29,Sunday,350
+285,28-06-2022,Aalopuri,Fastfood,20,3,60,Cash,Mr.,Night,2022,6,28,Tuesday,60
+286,14-12-2022,Vadapav,Fastfood,20,6,120,Cash,Mr.,Night,2022,12,14,Wednesday,120
+287,06-08-2022,Aalopuri,Fastfood,20,3,60,Cash,Mr.,Morning,2022,8,6,Saturday,60
+288,22-08-2022,Sandwich,Fastfood,60,7,420,Cash,Mr.,Night,2022,8,22,Monday,420
+289,28-11-2022,Aalopuri,Fastfood,20,7,140,Online,Mrs.,Midnight,2022,11,28,Monday,140
+290,03-05-2022,Panipuri,Fastfood,20,7,140,Cash,Mrs.,Morning,2022,5,3,Tuesday,140
+291,27-01-2023,Frankie,Fastfood,50,8,400,Online,Mrs.,Night,2023,1,27,Friday,400
+292,16-01-2023,Frankie,Fastfood,50,2,100,Cash,Mrs.,Midnight,2023,1,16,Monday,100
+293,21-04-2022,Panipuri,Fastfood,20,8,160,Online,Mrs.,Morning,2022,4,21,Thursday,160
+294,23-09-2022,Aalopuri,Fastfood,20,1,20,Cash,Mrs.,Evening,2022,9,23,Friday,20
+295,21-07-2022,Sandwich,Fastfood,60,7,420,Cash,Mr.,Midnight,2022,7,21,Thursday,420
+296,06-02-2023,Panipuri,Fastfood,20,7,140,Cash,Mrs.,Afternoon,2023,2,6,Monday,140
+297,30-04-2022,Sandwich,Fastfood,60,10,600,Online,Mr.,Evening,2022,4,30,Saturday,600
+298,19-07-2022,Sugarcane juice,Beverages,25,9,225,Cash,Mrs.,Afternoon,2022,7,19,Tuesday,225
+299,22-07-2022,Aalopuri,Fastfood,20,1,20,Online,Mrs.,Evening,2022,7,22,Friday,20
+300,27-06-2022,Aalopuri,Fastfood,20,8,160,Cash,Mr.,Afternoon,2022,6,27,Monday,160
+301,28-01-2023,Panipuri,Fastfood,20,7,140,Cash,Mr.,Night,2023,1,28,Saturday,140
+302,21-03-2023,Aalopuri,Fastfood,20,14,280,Cash,Mr.,Night,2023,3,21,Tuesday,280
+303,02-07-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mrs.,Midnight,2022,7,2,Saturday,25
+304,28-05-2022,Vadapav,Fastfood,20,15,300,Online,Mr.,Morning,2022,5,28,Saturday,300
+305,05-03-2023,Panipuri,Fastfood,20,4,80,Online,Mrs.,Morning,2023,3,5,Sunday,80
+306,03-03-2023,Cold coffee,Beverages,40,8,320,Online,Mrs.,Morning,2023,3,3,Friday,320
+307,13-02-2023,Vadapav,Fastfood,20,8,160,Cash,Mr.,Evening,2023,2,13,Monday,160
+308,17-12-2022,Sandwich,Fastfood,60,13,780,Online,Mr.,Evening,2022,12,17,Saturday,780
+309,14-10-2022,Sandwich,Fastfood,60,8,480,Online,Mr.,Evening,2022,10,14,Friday,480
+310,25-04-2022,Vadapav,Fastfood,20,4,80,Cash,Mr.,Afternoon,2022,4,25,Monday,80
+311,31-07-2022,Frankie,Fastfood,50,7,350,Cash,Mrs.,Morning,2022,7,31,Sunday,350
+312,28-12-2022,Cold coffee,Beverages,40,1,40,Cash,Mrs.,Night,2022,12,28,Wednesday,40
+313,19-04-2022,Cold coffee,Beverages,40,1,40,Cash,Mr.,Midnight,2022,4,19,Tuesday,40
+314,27-02-2023,Frankie,Fastfood,50,8,400,Online,Mrs.,Morning,2023,2,27,Monday,400
+315,20-02-2023,Cold coffee,Beverages,40,13,520,Online,Mrs.,Afternoon,2023,2,20,Monday,520
+316,02-11-2022,Frankie,Fastfood,50,4,200,Online,Mr.,Morning,2022,11,2,Wednesday,200
+317,10-03-2023,Aalopuri,Fastfood,20,12,240,Online,Mrs.,Afternoon,2023,3,10,Friday,240
+318,21-12-2022,Aalopuri,Fastfood,20,10,200,Online,Mrs.,Midnight,2022,12,21,Wednesday,200
+319,30-06-2022,Frankie,Fastfood,50,15,750,Cash,Mr.,Afternoon,2022,6,30,Thursday,750
+320,18-03-2023,Sugarcane juice,Beverages,25,7,175,Cash,Mrs.,Afternoon,2023,3,18,Saturday,175
+321,08-02-2023,Frankie,Fastfood,50,12,600,Cash,Mrs.,Evening,2023,2,8,Wednesday,600
+322,05-05-2022,Cold coffee,Beverages,40,11,440,Cash,Mr.,Morning,2022,5,5,Thursday,440
+323,29-12-2022,Aalopuri,Fastfood,20,4,80,Cash,Mr.,Morning,2022,12,29,Thursday,80
+324,18-07-2022,Sugarcane juice,Beverages,25,15,375,Online,Mrs.,Night,2022,7,18,Monday,375
+325,02-03-2023,Aalopuri,Fastfood,20,12,240,Online,Mrs.,Afternoon,2023,3,2,Thursday,240
+326,03-05-2022,Sandwich,Fastfood,60,8,480,Cash,Mr.,Evening,2022,5,3,Tuesday,480
+327,29-11-2022,Frankie,Fastfood,50,15,750,Cash,Mrs.,Midnight,2022,11,29,Tuesday,750
+328,16-06-2022,Vadapav,Fastfood,20,3,60,Online,Mr.,Evening,2022,6,16,Thursday,60
+329,10-01-2023,Panipuri,Fastfood,20,7,140,Online,Mrs.,Afternoon,2023,1,10,Tuesday,140
+330,22-09-2022,Panipuri,Fastfood,20,8,160,Online,Mr.,Morning,2022,9,22,Thursday,160
+331,21-08-2022,Panipuri,Fastfood,20,4,80,Online,Mrs.,Evening,2022,8,21,Sunday,80
+332,17-02-2023,Aalopuri,Fastfood,20,2,40,Online,Mrs.,Afternoon,2023,2,17,Friday,40
+333,30-10-2022,Sugarcane juice,Beverages,25,11,275,Cash,Mrs.,Afternoon,2022,10,30,Sunday,275
+334,04-04-2022,Cold coffee,Beverages,40,4,160,Cash,Mrs.,Evening,2022,4,4,Monday,160
+335,24-10-2022,Cold coffee,Beverages,40,11,440,Cash,Mr.,Night,2022,10,24,Monday,440
+336,03-09-2022,Sugarcane juice,Beverages,25,13,325,Cash,Mrs.,Midnight,2022,9,3,Saturday,325
+337,15-10-2022,Aalopuri,Fastfood,20,14,280,Online,Mrs.,Midnight,2022,10,15,Saturday,280
+338,06-05-2022,Sugarcane juice,Beverages,25,12,300,Cash,Mr.,Morning,2022,5,6,Friday,300
+339,16-02-2023,Sugarcane juice,Beverages,25,1,25,Cash,Mrs.,Midnight,2023,2,16,Thursday,25
+340,02-06-2022,Cold coffee,Beverages,40,4,160,Cash,Mrs.,Evening,2022,6,2,Thursday,160
+341,19-03-2023,Frankie,Fastfood,50,9,450,Cash,Mrs.,Evening,2023,3,19,Sunday,450
+342,11-03-2023,Vadapav,Fastfood,20,7,140,Online,Mr.,Afternoon,2023,3,11,Saturday,140
+343,18-01-2023,Sugarcane juice,Beverages,25,5,125,Cash,Mr.,Afternoon,2023,1,18,Wednesday,125
+344,13-05-2022,Cold coffee,Beverages,40,14,560,Cash,Mr.,Night,2022,5,13,Friday,560
+345,09-05-2022,Panipuri,Fastfood,20,14,280,Online,Mrs.,Night,2022,5,9,Monday,280
+346,31-01-2023,Cold coffee,Beverages,40,12,480,Cash,Mr.,Morning,2023,1,31,Tuesday,480
+347,24-06-2022,Frankie,Fastfood,50,7,350,Cash,Mrs.,Afternoon,2022,6,24,Friday,350
+348,19-09-2022,Vadapav,Fastfood,20,1,20,Online,Mrs.,Midnight,2022,9,19,Monday,20
+349,17-08-2022,Panipuri,Fastfood,20,5,100,Cash,Mrs.,Evening,2022,8,17,Wednesday,100
+350,21-09-2022,Cold coffee,Beverages,40,8,320,Online,Mrs.,Morning,2022,9,21,Wednesday,320
+351,08-07-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Night,2022,7,8,Friday,250
+352,25-05-2022,Frankie,Fastfood,50,11,550,Cash,Mrs.,Night,2022,5,25,Wednesday,550
+353,18-05-2022,Vadapav,Fastfood,20,4,80,Online,Mrs.,Midnight,2022,5,18,Wednesday,80
+354,16-01-2023,Panipuri,Fastfood,20,14,280,Online,Mr.,Midnight,2023,1,16,Monday,280
+355,15-03-2023,Cold coffee,Beverages,40,4,160,Online,Mr.,Midnight,2023,3,15,Wednesday,160
+356,26-05-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mrs.,Night,2022,5,26,Thursday,350
+357,21-09-2022,Sandwich,Fastfood,60,9,540,Online,Mrs.,Afternoon,2022,9,21,Wednesday,540
+358,27-10-2022,Aalopuri,Fastfood,20,6,120,Cash,Mr.,Night,2022,10,27,Thursday,120
+359,27-08-2022,Aalopuri,Fastfood,20,13,260,Online,Mrs.,Night,2022,8,27,Saturday,260
+360,06-10-2022,Cold coffee,Beverages,40,2,80,Online,Mrs.,Midnight,2022,10,6,Thursday,80
+361,30-06-2022,Sandwich,Fastfood,60,15,900,Online,Mrs.,Night,2022,6,30,Thursday,900
+362,30-12-2022,Sugarcane juice,Beverages,25,2,50,Cash,Mr.,Morning,2022,12,30,Friday,50
+363,09-05-2022,Frankie,Fastfood,50,9,450,Online,Mr.,Afternoon,2022,5,9,Monday,450
+364,11-10-2022,Cold coffee,Beverages,40,2,80,Online,Mr.,Night,2022,10,11,Tuesday,80
+365,08-07-2022,Panipuri,Fastfood,20,10,200,Online,Mr.,Night,2022,7,8,Friday,200
+366,30-11-2022,Sugarcane juice,Beverages,25,10,250,Online,Mrs.,Afternoon,2022,11,30,Wednesday,250
+367,10-08-2022,Panipuri,Fastfood,20,6,120,Online,Mr.,Afternoon,2022,8,10,Wednesday,120
+368,31-08-2022,Cold coffee,Beverages,40,2,80,Cash,Mr.,Night,2022,8,31,Wednesday,80
+369,03-07-2022,Sandwich,Fastfood,60,2,120,Online,Mrs.,Evening,2022,7,3,Sunday,120
+370,28-05-2022,Panipuri,Fastfood,20,5,100,Online,Mrs.,Midnight,2022,5,28,Saturday,100
+371,18-10-2022,Vadapav,Fastfood,20,5,100,Online,Mrs.,Night,2022,10,18,Tuesday,100
+372,19-11-2022,Frankie,Fastfood,50,12,600,Online,Mr.,Morning,2022,11,19,Saturday,600
+373,08-05-2022,Sugarcane juice,Beverages,25,12,300,Cash,Mrs.,Midnight,2022,5,8,Sunday,300
+374,24-07-2022,Frankie,Fastfood,50,10,500,Online,Mr.,Midnight,2022,7,24,Sunday,500
+375,17-11-2022,Panipuri,Fastfood,20,13,260,Cash,Mr.,Evening,2022,11,17,Thursday,260
+376,04-12-2022,Frankie,Fastfood,50,15,750,Cash,Mr.,Midnight,2022,12,4,Sunday,750
+377,20-05-2022,Sugarcane juice,Beverages,25,3,75,Online,Mrs.,Evening,2022,5,20,Friday,75
+378,24-04-2022,Vadapav,Fastfood,20,2,40,Cash,Mrs.,Midnight,2022,4,24,Sunday,40
+379,15-02-2023,Cold coffee,Beverages,40,14,560,Cash,Mr.,Afternoon,2023,2,15,Wednesday,560
+380,20-10-2022,Sandwich,Fastfood,60,5,300,Online,Mrs.,Afternoon,2022,10,20,Thursday,300
+381,26-02-2023,Vadapav,Fastfood,20,1,20,Online,Mr.,Morning,2023,2,26,Sunday,20
+382,16-08-2022,Cold coffee,Beverages,40,9,360,Cash,Mrs.,Night,2022,8,16,Tuesday,360
+383,06-05-2022,Aalopuri,Fastfood,20,7,140,Online,Mrs.,Morning,2022,5,6,Friday,140
+384,22-10-2022,Sugarcane juice,Beverages,25,1,25,Online,Mr.,Afternoon,2022,10,22,Saturday,25
+385,25-04-2022,Vadapav,Fastfood,20,5,100,Cash,Mr.,Morning,2022,4,25,Monday,100
+386,23-11-2022,Frankie,Fastfood,50,5,250,Online,Mr.,Midnight,2022,11,23,Wednesday,250
+387,17-03-2023,Sugarcane juice,Beverages,25,14,350,Cash,Mrs.,Midnight,2023,3,17,Friday,350
+388,09-10-2022,Sandwich,Fastfood,60,14,840,Cash,Mr.,Evening,2022,10,9,Sunday,840
+389,22-12-2022,Sandwich,Fastfood,60,12,720,Cash,Mrs.,Evening,2022,12,22,Thursday,720
+390,18-06-2022,Sugarcane juice,Beverages,25,5,125,Cash,Mr.,Midnight,2022,6,18,Saturday,125
+391,21-04-2022,Aalopuri,Fastfood,20,1,20,Online,Mrs.,Night,2022,4,21,Thursday,20
+392,18-09-2022,Aalopuri,Fastfood,20,15,300,Online,Mr.,Night,2022,9,18,Sunday,300
+393,02-07-2022,Sugarcane juice,Beverages,25,10,250,Online,Mrs.,Evening,2022,7,2,Saturday,250
+394,03-04-2022,Sandwich,Fastfood,60,1,60,Cash,Mrs.,Morning,2022,4,3,Sunday,60
+395,31-01-2023,Sandwich,Fastfood,60,3,180,Cash,Mrs.,Evening,2023,1,31,Tuesday,180
+396,31-10-2022,Frankie,Fastfood,50,15,750,Online,Mr.,Morning,2022,10,31,Monday,750
+397,06-07-2022,Aalopuri,Fastfood,20,2,40,Online,Mrs.,Afternoon,2022,7,6,Wednesday,40
+398,13-01-2023,Panipuri,Fastfood,20,6,120,Online,Mr.,Evening,2023,1,13,Friday,120
+399,24-06-2022,Panipuri,Fastfood,20,9,180,Cash,Mrs.,Evening,2022,6,24,Friday,180
+400,04-03-2023,Cold coffee,Beverages,40,15,600,Cash,Mrs.,Morning,2023,3,4,Saturday,600
+401,11-10-2022,Sugarcane juice,Beverages,25,8,200,Online,Mrs.,Midnight,2022,10,11,Tuesday,200
+402,19-03-2023,Frankie,Fastfood,50,7,350,Cash,Mr.,Night,2023,3,19,Sunday,350
+403,25-09-2022,Cold coffee,Beverages,40,3,120,Online,Mrs.,Midnight,2022,9,25,Sunday,120
+404,26-11-2022,Frankie,Fastfood,50,7,350,Cash,Mrs.,Midnight,2022,11,26,Saturday,350
+405,13-12-2022,Sugarcane juice,Beverages,25,10,250,Cash,Mr.,Night,2022,12,13,Tuesday,250
+406,13-10-2022,Cold coffee,Beverages,40,4,160,Online,Mrs.,Afternoon,2022,10,13,Thursday,160
+407,02-01-2023,Sugarcane juice,Beverages,25,2,50,Cash,Mr.,Evening,2023,1,2,Monday,50
+408,05-10-2022,Vadapav,Fastfood,20,4,80,Online,Mr.,Midnight,2022,10,5,Wednesday,80
+409,15-09-2022,Aalopuri,Fastfood,20,9,180,Cash,Mrs.,Morning,2022,9,15,Thursday,180
+410,23-11-2022,Aalopuri,Fastfood,20,15,300,Online,Mr.,Afternoon,2022,11,23,Wednesday,300
+411,20-11-2022,Panipuri,Fastfood,20,12,240,Cash,Mr.,Afternoon,2022,11,20,Sunday,240
+412,09-03-2023,Sugarcane juice,Beverages,25,14,350,Cash,Mr.,Afternoon,2023,3,9,Thursday,350
+413,03-04-2022,Aalopuri,Fastfood,20,10,200,Online,Mrs.,Midnight,2022,4,3,Sunday,200
+414,21-01-2023,Cold coffee,Beverages,40,13,520,Online,Mr.,Night,2023,1,21,Saturday,520
+415,05-12-2022,Vadapav,Fastfood,20,8,160,Online,Mr.,Evening,2022,12,5,Monday,160
+416,05-08-2022,Sandwich,Fastfood,60,9,540,Online,Mr.,Morning,2022,8,5,Friday,540
+417,16-01-2023,Panipuri,Fastfood,20,3,60,Cash,Mr.,Evening,2023,1,16,Monday,60
+418,12-11-2022,Cold coffee,Beverages,40,7,280,Online,Mr.,Night,2022,11,12,Saturday,280
+419,08-10-2022,Sugarcane juice,Beverages,25,14,350,Online,Mrs.,Midnight,2022,10,8,Saturday,350
+420,30-01-2023,Frankie,Fastfood,50,13,650,Online,Mrs.,Evening,2023,1,30,Monday,650
+421,24-03-2023,Cold coffee,Beverages,40,2,80,Online,Mr.,Midnight,2023,3,24,Friday,80
+422,02-08-2022,Cold coffee,Beverages,40,7,280,Online,Mr.,Evening,2022,8,2,Tuesday,280
+423,21-10-2022,Frankie,Fastfood,50,7,350,Cash,Mrs.,Night,2022,10,21,Friday,350
+424,21-04-2022,Sugarcane juice,Beverages,25,9,225,Online,Mrs.,Midnight,2022,4,21,Thursday,225
+425,17-08-2022,Panipuri,Fastfood,20,14,280,Online,Mr.,Afternoon,2022,8,17,Wednesday,280
+426,20-01-2023,Frankie,Fastfood,50,14,700,Cash,Mr.,Midnight,2023,1,20,Friday,700
+427,21-05-2022,Sandwich,Fastfood,60,2,120,Online,Mr.,Afternoon,2022,5,21,Saturday,120
+428,24-12-2022,Sugarcane juice,Beverages,25,8,200,Online,Mr.,Afternoon,2022,12,24,Saturday,200
+429,19-09-2022,Cold coffee,Beverages,40,3,120,Online,Mr.,Night,2022,9,19,Monday,120
+430,05-11-2022,Sandwich,Fastfood,60,4,240,Online,Mr.,Night,2022,11,5,Saturday,240
+431,16-03-2023,Panipuri,Fastfood,20,6,120,Online,Mr.,Evening,2023,3,16,Thursday,120
+432,27-03-2023,Panipuri,Fastfood,20,6,120,Online,Mr.,Afternoon,2023,3,27,Monday,120
+433,27-05-2022,Panipuri,Fastfood,20,14,280,Online,Mrs.,Evening,2022,5,27,Friday,280
+434,21-08-2022,Aalopuri,Fastfood,20,12,240,Cash,Mr.,Morning,2022,8,21,Sunday,240
+435,08-05-2022,Sandwich,Fastfood,60,1,60,Cash,Mrs.,Afternoon,2022,5,8,Sunday,60
+436,05-01-2023,Frankie,Fastfood,50,10,500,Cash,Mr.,Midnight,2023,1,5,Thursday,500
+437,31-08-2022,Cold coffee,Beverages,40,1,40,Cash,Mr.,Morning,2022,8,31,Wednesday,40
+438,20-06-2022,Cold coffee,Beverages,40,5,200,Online,Mr.,Morning,2022,6,20,Monday,200
+439,30-09-2022,Frankie,Fastfood,50,13,650,Online,Mr.,Afternoon,2022,9,30,Friday,650
+440,28-11-2022,Aalopuri,Fastfood,20,7,140,Cash,Mr.,Afternoon,2022,11,28,Monday,140
+441,02-11-2022,Aalopuri,Fastfood,20,1,20,Online,Mrs.,Midnight,2022,11,2,Wednesday,20
+442,22-08-2022,Sugarcane juice,Beverages,25,7,175,Online,Mrs.,Night,2022,8,22,Monday,175
+443,05-09-2022,Sugarcane juice,Beverages,25,12,300,Cash,Mrs.,Night,2022,9,5,Monday,300
+444,28-09-2022,Frankie,Fastfood,50,4,200,Cash,Mr.,Evening,2022,9,28,Wednesday,200
+445,22-10-2022,Sandwich,Fastfood,60,14,840,Online,Mrs.,Morning,2022,10,22,Saturday,840
+446,31-08-2022,Cold coffee,Beverages,40,9,360,Cash,Mr.,Night,2022,8,31,Wednesday,360
+447,17-01-2023,Frankie,Fastfood,50,6,300,Online,Mrs.,Afternoon,2023,1,17,Tuesday,300
+448,27-07-2022,Vadapav,Fastfood,20,6,120,Cash,Mrs.,Evening,2022,7,27,Wednesday,120
+449,09-09-2022,Frankie,Fastfood,50,4,200,Cash,Mr.,Afternoon,2022,9,9,Friday,200
+450,20-05-2022,Sugarcane juice,Beverages,25,1,25,Online,Mr.,Morning,2022,5,20,Friday,25
+451,15-03-2023,Sugarcane juice,Beverages,25,10,250,Cash,Mrs.,Midnight,2023,3,15,Wednesday,250
+452,25-12-2022,Frankie,Fastfood,50,5,250,Online,Mr.,Afternoon,2022,12,25,Sunday,250
+453,20-10-2022,Sandwich,Fastfood,60,1,60,Online,Mrs.,Midnight,2022,10,20,Thursday,60
+454,07-03-2023,Sandwich,Fastfood,60,1,60,Online,Mrs.,Evening,2023,3,7,Tuesday,60
+455,01-03-2023,Cold coffee,Beverages,40,11,440,Cash,Mr.,Midnight,2023,3,1,Wednesday,440
+456,31-12-2022,Cold coffee,Beverages,40,13,520,Cash,Mrs.,Night,2022,12,31,Saturday,520
+457,16-10-2022,Cold coffee,Beverages,40,11,440,Cash,Mr.,Evening,2022,10,16,Sunday,440
+458,12-09-2022,Sugarcane juice,Beverages,25,8,200,Cash,Mrs.,Midnight,2022,9,12,Monday,200
+459,08-06-2022,Vadapav,Fastfood,20,14,280,Cash,Mr.,Night,2022,6,8,Wednesday,280
+460,20-11-2022,Aalopuri,Fastfood,20,2,40,Cash,Mr.,Morning,2022,11,20,Sunday,40
+461,22-07-2022,Sugarcane juice,Beverages,25,5,125,Cash,Mr.,Midnight,2022,7,22,Friday,125
+462,24-04-2022,Vadapav,Fastfood,20,3,60,Cash,Mr.,Morning,2022,4,24,Sunday,60
+463,11-06-2022,Sandwich,Fastfood,60,6,360,Online,Mr.,Midnight,2022,6,11,Saturday,360
+464,18-10-2022,Sugarcane juice,Beverages,25,13,325,Cash,Mr.,Morning,2022,10,18,Tuesday,325
+465,15-01-2023,Sugarcane juice,Beverages,25,12,300,Online,Mr.,Evening,2023,1,15,Sunday,300
+466,11-01-2023,Panipuri,Fastfood,20,6,120,Cash,Mr.,Evening,2023,1,11,Wednesday,120
+467,17-10-2022,Aalopuri,Fastfood,20,11,220,Online,Mr.,Morning,2022,10,17,Monday,220
+468,08-09-2022,Panipuri,Fastfood,20,2,40,Cash,Mr.,Evening,2022,9,8,Thursday,40
+469,15-05-2022,Sandwich,Fastfood,60,7,420,Online,Mrs.,Morning,2022,5,15,Sunday,420
+470,29-09-2022,Vadapav,Fastfood,20,8,160,Cash,Mrs.,Morning,2022,9,29,Thursday,160
+471,13-02-2023,Panipuri,Fastfood,20,7,140,Cash,Mrs.,Afternoon,2023,2,13,Monday,140
+472,11-01-2023,Panipuri,Fastfood,20,10,200,Cash,Mr.,Midnight,2023,1,11,Wednesday,200
+473,04-09-2022,Sandwich,Fastfood,60,5,300,Cash,Mrs.,Evening,2022,9,4,Sunday,300
+474,28-08-2022,Sugarcane juice,Beverages,25,15,375,Cash,Mrs.,Night,2022,8,28,Sunday,375
+475,24-02-2023,Cold coffee,Beverages,40,6,240,Cash,Mrs.,Night,2023,2,24,Friday,240
+476,02-02-2023,Aalopuri,Fastfood,20,10,200,Cash,Mr.,Morning,2023,2,2,Thursday,200
+477,13-02-2023,Sandwich,Fastfood,60,15,900,Cash,Mrs.,Midnight,2023,2,13,Monday,900
+478,27-12-2022,Sugarcane juice,Beverages,25,9,225,Cash,Mrs.,Afternoon,2022,12,27,Tuesday,225
+479,13-02-2023,Sandwich,Fastfood,60,11,660,Cash,Mrs.,Afternoon,2023,2,13,Monday,660
+480,02-10-2022,Vadapav,Fastfood,20,12,240,Cash,Mr.,Evening,2022,10,2,Sunday,240
+481,29-10-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mr.,Evening,2022,10,29,Saturday,100
+482,31-01-2023,Aalopuri,Fastfood,20,1,20,Online,Mr.,Afternoon,2023,1,31,Tuesday,20
+483,27-04-2022,Panipuri,Fastfood,20,9,180,Cash,Mrs.,Morning,2022,4,27,Wednesday,180
+484,21-03-2023,Cold coffee,Beverages,40,5,200,Cash,Mrs.,Afternoon,2023,3,21,Tuesday,200
+485,26-02-2023,Aalopuri,Fastfood,20,6,120,Cash,Mrs.,Midnight,2023,2,26,Sunday,120
+486,14-02-2023,Vadapav,Fastfood,20,6,120,Cash,Mrs.,Midnight,2023,2,14,Tuesday,120
+487,27-05-2022,Sandwich,Fastfood,60,9,540,Cash,Mrs.,Midnight,2022,5,27,Friday,540
+488,21-09-2022,Cold coffee,Beverages,40,10,400,Cash,Mr.,Midnight,2022,9,21,Wednesday,400
+489,03-02-2023,Frankie,Fastfood,50,13,650,Online,Mrs.,Evening,2023,2,3,Friday,650
+490,26-12-2022,Cold coffee,Beverages,40,8,320,Cash,Mr.,Morning,2022,12,26,Monday,320
+491,31-05-2022,Vadapav,Fastfood,20,2,40,Online,Mrs.,Midnight,2022,5,31,Tuesday,40
+492,11-07-2022,Sandwich,Fastfood,60,15,900,Cash,Mr.,Afternoon,2022,7,11,Monday,900
+493,02-10-2022,Cold coffee,Beverages,40,2,80,Online,Mr.,Morning,2022,10,2,Sunday,80
+494,14-01-2023,Cold coffee,Beverages,40,10,400,Cash,Mrs.,Night,2023,1,14,Saturday,400
+495,20-10-2022,Aalopuri,Fastfood,20,13,260,Online,Mrs.,Midnight,2022,10,20,Thursday,260
+496,07-11-2022,Cold coffee,Beverages,40,10,400,Online,Mrs.,Night,2022,11,7,Monday,400
+497,25-01-2023,Sandwich,Fastfood,60,7,420,Cash,Mr.,Midnight,2023,1,25,Wednesday,420
+498,16-06-2022,Frankie,Fastfood,50,1,50,Cash,Mr.,Midnight,2022,6,16,Thursday,50
+499,27-07-2022,Sandwich,Fastfood,60,8,480,Online,Mrs.,Evening,2022,7,27,Wednesday,480
+500,08-04-2022,Vadapav,Fastfood,20,4,80,Online,Mrs.,Midnight,2022,4,8,Friday,80
+501,09-08-2022,Sugarcane juice,Beverages,25,14,350,Online,Mrs.,Afternoon,2022,8,9,Tuesday,350
+502,04-01-2023,Panipuri,Fastfood,20,13,260,Online,Mr.,Night,2023,1,4,Wednesday,260
+503,04-11-2022,Aalopuri,Fastfood,20,13,260,Cash,Mrs.,Morning,2022,11,4,Friday,260
+504,09-12-2022,Cold coffee,Beverages,40,8,320,Cash,Mr.,Evening,2022,12,9,Friday,320
+505,12-02-2023,Frankie,Fastfood,50,4,200,Cash,Mr.,Night,2023,2,12,Sunday,200
+506,26-12-2022,Cold coffee,Beverages,40,12,480,Cash,Mrs.,Midnight,2022,12,26,Monday,480
+507,14-12-2022,Aalopuri,Fastfood,20,14,280,Online,Mrs.,Morning,2022,12,14,Wednesday,280
+508,10-12-2022,Sandwich,Fastfood,60,1,60,Cash,Mr.,Night,2022,12,10,Saturday,60
+509,26-10-2022,Vadapav,Fastfood,20,11,220,Online,Mr.,Evening,2022,10,26,Wednesday,220
+510,04-04-2022,Sandwich,Fastfood,60,14,840,Online,Mr.,Afternoon,2022,4,4,Monday,840
+511,02-08-2022,Panipuri,Fastfood,20,4,80,Cash,Mrs.,Night,2022,8,2,Tuesday,80
+512,11-01-2023,Panipuri,Fastfood,20,3,60,Cash,Mrs.,Afternoon,2023,1,11,Wednesday,60
+513,16-07-2022,Cold coffee,Beverages,40,5,200,Cash,Mrs.,Night,2022,7,16,Saturday,200
+514,24-08-2022,Cold coffee,Beverages,40,8,320,Online,Mrs.,Evening,2022,8,24,Wednesday,320
+515,02-11-2022,Sandwich,Fastfood,60,7,420,Online,Mrs.,Night,2022,11,2,Wednesday,420
+516,22-09-2022,Sugarcane juice,Beverages,25,12,300,Online,Mrs.,Midnight,2022,9,22,Thursday,300
+517,02-07-2022,Panipuri,Fastfood,20,13,260,Online,Mr.,Evening,2022,7,2,Saturday,260
+518,09-12-2022,Aalopuri,Fastfood,20,6,120,Cash,Mrs.,Morning,2022,12,9,Friday,120
+519,25-11-2022,Cold coffee,Beverages,40,10,400,Cash,Mr.,Morning,2022,11,25,Friday,400
+520,03-04-2022,Panipuri,Fastfood,20,11,220,Online,Mrs.,Night,2022,4,3,Sunday,220
+521,27-01-2023,Panipuri,Fastfood,20,14,280,Online,Mr.,Morning,2023,1,27,Friday,280
+522,29-12-2022,Panipuri,Fastfood,20,13,260,Cash,Mrs.,Midnight,2022,12,29,Thursday,260
+523,03-11-2022,Frankie,Fastfood,50,6,300,Cash,Mr.,Afternoon,2022,11,3,Thursday,300
+524,01-05-2022,Aalopuri,Fastfood,20,13,260,Online,Mr.,Afternoon,2022,5,1,Sunday,260
+525,04-05-2022,Vadapav,Fastfood,20,3,60,Cash,Mr.,Midnight,2022,5,4,Wednesday,60
+526,04-07-2022,Sandwich,Fastfood,60,10,600,Cash,Mrs.,Evening,2022,7,4,Monday,600
+527,06-01-2023,Sugarcane juice,Beverages,25,6,150,Cash,Mrs.,Afternoon,2023,1,6,Friday,150
+528,01-07-2022,Sugarcane juice,Beverages,25,7,175,Cash,Mrs.,Midnight,2022,7,1,Friday,175
+529,15-05-2022,Aalopuri,Fastfood,20,12,240,Cash,Mrs.,Afternoon,2022,5,15,Sunday,240
+530,27-07-2022,Panipuri,Fastfood,20,6,120,Cash,Mrs.,Night,2022,7,27,Wednesday,120
+531,04-10-2022,Cold coffee,Beverages,40,10,400,Cash,Mr.,Night,2022,10,4,Tuesday,400
+532,27-03-2023,Panipuri,Fastfood,20,13,260,Online,Mrs.,Midnight,2023,3,27,Monday,260
+533,05-02-2023,Frankie,Fastfood,50,2,100,Online,Mrs.,Night,2023,2,5,Sunday,100
+534,16-05-2022,Vadapav,Fastfood,20,2,40,Online,Mrs.,Night,2022,5,16,Monday,40
+535,05-09-2022,Sandwich,Fastfood,60,4,240,Online,Mr.,Midnight,2022,9,5,Monday,240
+536,01-03-2023,Sugarcane juice,Beverages,25,7,175,Cash,Mrs.,Evening,2023,3,1,Wednesday,175
+537,25-01-2023,Panipuri,Fastfood,20,3,60,Cash,Mr.,Evening,2023,1,25,Wednesday,60
+538,05-06-2022,Panipuri,Fastfood,20,7,140,Online,Mr.,Morning,2022,6,5,Sunday,140
+539,07-09-2022,Panipuri,Fastfood,20,3,60,Online,Mr.,Evening,2022,9,7,Wednesday,60
+540,27-05-2022,Vadapav,Fastfood,20,13,260,Cash,Mr.,Afternoon,2022,5,27,Friday,260
+541,30-07-2022,Panipuri,Fastfood,20,12,240,Cash,Mr.,Night,2022,7,30,Saturday,240
+542,04-08-2022,Sugarcane juice,Beverages,25,9,225,Cash,Mr.,Evening,2022,8,4,Thursday,225
+543,10-04-2022,Aalopuri,Fastfood,20,15,300,Cash,Mrs.,Evening,2022,4,10,Sunday,300
+544,14-12-2022,Sandwich,Fastfood,60,15,900,Online,Mrs.,Morning,2022,12,14,Wednesday,900
+545,01-01-2023,Sandwich,Fastfood,60,13,780,Online,Mrs.,Midnight,2023,1,1,Sunday,780
+546,09-07-2022,Aalopuri,Fastfood,20,1,20,Cash,Mrs.,Midnight,2022,7,9,Saturday,20
+547,14-05-2022,Cold coffee,Beverages,40,10,400,Online,Mr.,Morning,2022,5,14,Saturday,400
+548,29-03-2023,Cold coffee,Beverages,40,14,560,Cash,Mr.,Afternoon,2023,3,29,Wednesday,560
+549,15-04-2022,Sugarcane juice,Beverages,25,3,75,Online,Mr.,Afternoon,2022,4,15,Friday,75
+550,15-11-2022,Cold coffee,Beverages,40,15,600,Online,Mr.,Afternoon,2022,11,15,Tuesday,600
+551,30-07-2022,Sugarcane juice,Beverages,25,7,175,Cash,Mr.,Evening,2022,7,30,Saturday,175
+552,12-09-2022,Sugarcane juice,Beverages,25,15,375,Cash,Mrs.,Midnight,2022,9,12,Monday,375
+553,11-11-2022,Panipuri,Fastfood,20,14,280,Cash,Mr.,Evening,2022,11,11,Friday,280
+554,09-03-2023,Panipuri,Fastfood,20,4,80,Cash,Mrs.,Afternoon,2023,3,9,Thursday,80
+555,16-04-2022,Sandwich,Fastfood,60,6,360,Cash,Mrs.,Evening,2022,4,16,Saturday,360
+556,27-02-2023,Vadapav,Fastfood,20,9,180,Cash,Mrs.,Night,2023,2,27,Monday,180
+557,30-06-2022,Sandwich,Fastfood,60,2,120,Cash,Mrs.,Evening,2022,6,30,Thursday,120
+558,01-10-2022,Panipuri,Fastfood,20,5,100,Online,Mr.,Morning,2022,10,1,Saturday,100
+559,31-08-2022,Cold coffee,Beverages,40,5,200,Online,Mrs.,Night,2022,8,31,Wednesday,200
+560,10-12-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mr.,Evening,2022,12,10,Saturday,25
+561,13-06-2022,Panipuri,Fastfood,20,1,20,Cash,Mrs.,Midnight,2022,6,13,Monday,20
+562,09-08-2022,Frankie,Fastfood,50,4,200,Cash,Mr.,Afternoon,2022,8,9,Tuesday,200
+563,13-10-2022,Frankie,Fastfood,50,7,350,Online,Mrs.,Evening,2022,10,13,Thursday,350
+564,27-09-2022,Cold coffee,Beverages,40,2,80,Online,Mr.,Morning,2022,9,27,Tuesday,80
+565,27-09-2022,Panipuri,Fastfood,20,15,300,Cash,Mr.,Evening,2022,9,27,Tuesday,300
+566,19-07-2022,Frankie,Fastfood,50,3,150,Cash,Mr.,Evening,2022,7,19,Tuesday,150
+567,16-10-2022,Cold coffee,Beverages,40,7,280,Online,Mrs.,Afternoon,2022,10,16,Sunday,280
+568,29-12-2022,Panipuri,Fastfood,20,12,240,Online,Mrs.,Afternoon,2022,12,29,Thursday,240
+569,02-01-2023,Cold coffee,Beverages,40,15,600,Online,Mrs.,Midnight,2023,1,2,Monday,600
+570,15-09-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mr.,Morning,2022,9,15,Thursday,100
+571,28-11-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mrs.,Evening,2022,11,28,Monday,25
+572,02-04-2022,Sandwich,Fastfood,60,15,900,Cash,Mr.,Afternoon,2022,4,2,Saturday,900
+573,07-09-2022,Frankie,Fastfood,50,2,100,Cash,Mr.,Afternoon,2022,9,7,Wednesday,100
+574,22-10-2022,Aalopuri,Fastfood,20,1,20,Cash,Mrs.,Night,2022,10,22,Saturday,20
+575,24-12-2022,Vadapav,Fastfood,20,1,20,Online,Mrs.,Midnight,2022,12,24,Saturday,20
+576,23-03-2023,Panipuri,Fastfood,20,12,240,Cash,Mrs.,Afternoon,2023,3,23,Thursday,240
+577,06-09-2022,Cold coffee,Beverages,40,7,280,Cash,Mr.,Evening,2022,9,6,Tuesday,280
+578,30-06-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Night,2022,6,30,Thursday,250
+579,27-04-2022,Panipuri,Fastfood,20,2,40,Cash,Mr.,Evening,2022,4,27,Wednesday,40
+580,01-07-2022,Panipuri,Fastfood,20,10,200,Online,Mr.,Night,2022,7,1,Friday,200
+581,23-04-2022,Sugarcane juice,Beverages,25,13,325,Cash,Mr.,Afternoon,2022,4,23,Saturday,325
+582,12-05-2022,Aalopuri,Fastfood,20,13,260,Cash,Mr.,Morning,2022,5,12,Thursday,260
+583,31-05-2022,Frankie,Fastfood,50,8,400,Cash,Mr.,Night,2022,5,31,Tuesday,400
+584,04-12-2022,Cold coffee,Beverages,40,15,600,Cash,Mr.,Morning,2022,12,4,Sunday,600
+585,05-03-2023,Vadapav,Fastfood,20,11,220,Cash,Mrs.,Morning,2023,3,5,Sunday,220
+586,22-05-2022,Sandwich,Fastfood,60,15,900,Online,Mr.,Night,2022,5,22,Sunday,900
+587,09-04-2022,Aalopuri,Fastfood,20,10,200,Cash,Mrs.,Night,2022,4,9,Saturday,200
+588,16-06-2022,Frankie,Fastfood,50,11,550,Cash,Mrs.,Morning,2022,6,16,Thursday,550
+589,25-08-2022,Cold coffee,Beverages,40,5,200,Cash,Mr.,Night,2022,8,25,Thursday,200
+590,27-03-2023,Panipuri,Fastfood,20,15,300,Online,Mr.,Midnight,2023,3,27,Monday,300
+591,01-10-2022,Sandwich,Fastfood,60,13,780,Cash,Mrs.,Morning,2022,10,1,Saturday,780
+592,04-12-2022,Sugarcane juice,Beverages,25,7,175,Cash,Mr.,Morning,2022,12,4,Sunday,175
+593,16-02-2023,Sugarcane juice,Beverages,25,9,225,Cash,Mrs.,Evening,2023,2,16,Thursday,225
+594,20-01-2023,Frankie,Fastfood,50,6,300,Cash,Mrs.,Morning,2023,1,20,Friday,300
+595,22-02-2023,Frankie,Fastfood,50,9,450,Online,Mr.,Afternoon,2023,2,22,Wednesday,450
+596,26-04-2022,Cold coffee,Beverages,40,1,40,Online,Mrs.,Night,2022,4,26,Tuesday,40
+597,30-11-2022,Panipuri,Fastfood,20,10,200,Online,Mr.,Midnight,2022,11,30,Wednesday,200
+598,02-08-2022,Cold coffee,Beverages,40,8,320,Cash,Mrs.,Afternoon,2022,8,2,Tuesday,320
+599,03-10-2022,Frankie,Fastfood,50,13,650,Cash,Mr.,Morning,2022,10,3,Monday,650
+600,24-12-2022,Panipuri,Fastfood,20,6,120,Cash,Mrs.,Morning,2022,12,24,Saturday,120
+601,01-11-2022,Aalopuri,Fastfood,20,12,240,Online,Mr.,Morning,2022,11,1,Tuesday,240
+602,27-08-2022,Aalopuri,Fastfood,20,10,200,Cash,Mr.,Night,2022,8,27,Saturday,200
+603,31-08-2022,Vadapav,Fastfood,20,10,200,Cash,Mrs.,Afternoon,2022,8,31,Wednesday,200
+604,08-09-2022,Frankie,Fastfood,50,10,500,Cash,Mrs.,Night,2022,9,8,Thursday,500
+605,04-04-2022,Cold coffee,Beverages,40,15,600,Cash,Mrs.,Afternoon,2022,4,4,Monday,600
+606,09-04-2022,Cold coffee,Beverages,40,6,240,Cash,Mrs.,Night,2022,4,9,Saturday,240
+607,15-12-2022,Vadapav,Fastfood,20,9,180,Cash,Mrs.,Afternoon,2022,12,15,Thursday,180
+608,28-02-2023,Aalopuri,Fastfood,20,1,20,Online,Mr.,Midnight,2023,2,28,Tuesday,20
+609,07-02-2023,Aalopuri,Fastfood,20,14,280,Online,Mr.,Midnight,2023,2,7,Tuesday,280
+610,08-05-2022,Frankie,Fastfood,50,13,650,Online,Mrs.,Evening,2022,5,8,Sunday,650
+611,25-06-2022,Aalopuri,Fastfood,20,2,40,Online,Mrs.,Morning,2022,6,25,Saturday,40
+612,06-02-2023,Aalopuri,Fastfood,20,3,60,Online,Mr.,Midnight,2023,2,6,Monday,60
+613,10-06-2022,Vadapav,Fastfood,20,5,100,Online,Mrs.,Night,2022,6,10,Friday,100
+614,19-12-2022,Vadapav,Fastfood,20,2,40,Online,Mr.,Morning,2022,12,19,Monday,40
+615,14-08-2022,Sandwich,Fastfood,60,14,840,Online,Mr.,Morning,2022,8,14,Sunday,840
+616,15-07-2022,Vadapav,Fastfood,20,6,120,Online,Mrs.,Midnight,2022,7,15,Friday,120
+617,28-06-2022,Sugarcane juice,Beverages,25,2,50,Cash,Mr.,Night,2022,6,28,Tuesday,50
+618,08-04-2022,Frankie,Fastfood,50,1,50,Online,Mr.,Evening,2022,4,8,Friday,50
+619,09-09-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mrs.,Morning,2022,9,9,Friday,100
+620,14-09-2022,Panipuri,Fastfood,20,12,240,Online,Mrs.,Evening,2022,9,14,Wednesday,240
+621,13-02-2023,Aalopuri,Fastfood,20,2,40,Online,Mrs.,Evening,2023,2,13,Monday,40
+622,14-12-2022,Panipuri,Fastfood,20,13,260,Online,Mr.,Afternoon,2022,12,14,Wednesday,260
+623,02-04-2022,Cold coffee,Beverages,40,15,600,Cash,Mr.,Midnight,2022,4,2,Saturday,600
+624,08-03-2023,Sandwich,Fastfood,60,9,540,Cash,Mrs.,Morning,2023,3,8,Wednesday,540
+625,17-06-2022,Sandwich,Fastfood,60,15,900,Online,Mr.,Morning,2022,6,17,Friday,900
+626,01-02-2023,Cold coffee,Beverages,40,15,600,Cash,Mr.,Night,2023,2,1,Wednesday,600
+627,22-06-2022,Sugarcane juice,Beverages,25,15,375,Online,Mr.,Afternoon,2022,6,22,Wednesday,375
+628,02-05-2022,Cold coffee,Beverages,40,10,400,Online,Mrs.,Night,2022,5,2,Monday,400
+629,20-01-2023,Sugarcane juice,Beverages,25,9,225,Cash,Mrs.,Evening,2023,1,20,Friday,225
+630,27-05-2022,Frankie,Fastfood,50,7,350,Cash,Mrs.,Morning,2022,5,27,Friday,350
+631,01-07-2022,Cold coffee,Beverages,40,13,520,Cash,Mrs.,Evening,2022,7,1,Friday,520
+632,28-10-2022,Panipuri,Fastfood,20,9,180,Online,Mrs.,Night,2022,10,28,Friday,180
+633,24-05-2022,Cold coffee,Beverages,40,3,120,Online,Mr.,Evening,2022,5,24,Tuesday,120
+634,26-07-2022,Panipuri,Fastfood,20,13,260,Cash,Mr.,Afternoon,2022,7,26,Tuesday,260
+635,06-02-2023,Vadapav,Fastfood,20,15,300,Online,Mrs.,Night,2023,2,6,Monday,300
+636,26-04-2022,Cold coffee,Beverages,40,12,480,Online,Mr.,Morning,2022,4,26,Tuesday,480
+637,14-05-2022,Aalopuri,Fastfood,20,7,140,Cash,Mr.,Midnight,2022,5,14,Saturday,140
+638,20-08-2022,Cold coffee,Beverages,40,11,440,Online,Mrs.,Afternoon,2022,8,20,Saturday,440
+639,26-01-2023,Vadapav,Fastfood,20,14,280,Cash,Mrs.,Morning,2023,1,26,Thursday,280
+640,04-01-2023,Sandwich,Fastfood,60,15,900,Online,Mr.,Night,2023,1,4,Wednesday,900
+641,09-02-2023,Vadapav,Fastfood,20,15,300,Cash,Mr.,Afternoon,2023,2,9,Thursday,300
+642,09-05-2022,Cold coffee,Beverages,40,10,400,Online,Mrs.,Morning,2022,5,9,Monday,400
+643,20-10-2022,Sugarcane juice,Beverages,25,2,50,Cash,Mr.,Afternoon,2022,10,20,Thursday,50
+644,03-02-2023,Panipuri,Fastfood,20,5,100,Online,Mrs.,Evening,2023,2,3,Friday,100
+645,26-07-2022,Sandwich,Fastfood,60,9,540,Cash,Mrs.,Night,2022,7,26,Tuesday,540
+646,30-08-2022,Vadapav,Fastfood,20,14,280,Online,Mrs.,Afternoon,2022,8,30,Tuesday,280
+647,05-06-2022,Vadapav,Fastfood,20,3,60,Cash,Mr.,Afternoon,2022,6,5,Sunday,60
+648,27-05-2022,Sandwich,Fastfood,60,7,420,Cash,Mr.,Night,2022,5,27,Friday,420
+649,05-11-2022,Frankie,Fastfood,50,9,450,Cash,Mr.,Midnight,2022,11,5,Saturday,450
+650,07-04-2022,Sandwich,Fastfood,60,13,780,Online,Mrs.,Morning,2022,4,7,Thursday,780
+651,11-07-2022,Sandwich,Fastfood,60,10,600,Online,Mrs.,Midnight,2022,7,11,Monday,600
+652,21-05-2022,Cold coffee,Beverages,40,13,520,Online,Mrs.,Afternoon,2022,5,21,Saturday,520
+653,30-05-2022,Frankie,Fastfood,50,10,500,Online,Mrs.,Midnight,2022,5,30,Monday,500
+654,04-03-2023,Vadapav,Fastfood,20,9,180,Cash,Mrs.,Morning,2023,3,4,Saturday,180
+655,30-06-2022,Sugarcane juice,Beverages,25,12,300,Online,Mr.,Morning,2022,6,30,Thursday,300
+656,28-11-2022,Sandwich,Fastfood,60,6,360,Online,Mrs.,Midnight,2022,11,28,Monday,360
+657,10-01-2023,Cold coffee,Beverages,40,7,280,Online,Mr.,Midnight,2023,1,10,Tuesday,280
+658,10-10-2022,Aalopuri,Fastfood,20,12,240,Online,Mrs.,Afternoon,2022,10,10,Monday,240
+659,21-01-2023,Panipuri,Fastfood,20,2,40,Online,Mr.,Afternoon,2023,1,21,Saturday,40
+660,25-07-2022,Sandwich,Fastfood,60,9,540,Cash,Mrs.,Night,2022,7,25,Monday,540
+661,11-10-2022,Frankie,Fastfood,50,7,350,Online,Mrs.,Midnight,2022,10,11,Tuesday,350
+662,15-02-2023,Panipuri,Fastfood,20,3,60,Online,Mrs.,Afternoon,2023,2,15,Wednesday,60
+663,05-02-2023,Sugarcane juice,Beverages,25,1,25,Online,Mr.,Night,2023,2,5,Sunday,25
+664,31-10-2022,Frankie,Fastfood,50,10,500,Online,Mrs.,Morning,2022,10,31,Monday,500
+665,06-05-2022,Aalopuri,Fastfood,20,14,280,Online,Mrs.,Evening,2022,5,6,Friday,280
+666,25-01-2023,Panipuri,Fastfood,20,9,180,Cash,Mr.,Evening,2023,1,25,Wednesday,180
+667,28-09-2022,Vadapav,Fastfood,20,3,60,Cash,Mrs.,Evening,2022,9,28,Wednesday,60
+668,11-05-2022,Aalopuri,Fastfood,20,4,80,Online,Mr.,Morning,2022,5,11,Wednesday,80
+669,18-03-2023,Sandwich,Fastfood,60,11,660,Online,Mr.,Evening,2023,3,18,Saturday,660
+670,05-07-2022,Panipuri,Fastfood,20,15,300,Cash,Mr.,Night,2022,7,5,Tuesday,300
+671,09-10-2022,Sandwich,Fastfood,60,2,120,Online,Mr.,Afternoon,2022,10,9,Sunday,120
+672,24-11-2022,Cold coffee,Beverages,40,3,120,Online,Mrs.,Evening,2022,11,24,Thursday,120
+673,17-09-2022,Sandwich,Fastfood,60,12,720,Cash,Mr.,Midnight,2022,9,17,Saturday,720
+674,17-07-2022,Sugarcane juice,Beverages,25,13,325,Cash,Mr.,Morning,2022,7,17,Sunday,325
+675,17-04-2022,Sandwich,Fastfood,60,12,720,Cash,Mr.,Night,2022,4,17,Sunday,720
+676,04-05-2022,Frankie,Fastfood,50,7,350,Cash,Mrs.,Evening,2022,5,4,Wednesday,350
+677,19-05-2022,Cold coffee,Beverages,40,3,120,Online,Mrs.,Morning,2022,5,19,Thursday,120
+678,23-05-2022,Aalopuri,Fastfood,20,3,60,Online,Mr.,Evening,2022,5,23,Monday,60
+679,02-11-2022,Sandwich,Fastfood,60,12,720,Online,Mr.,Morning,2022,11,2,Wednesday,720
+680,20-04-2022,Cold coffee,Beverages,40,4,160,Cash,Mr.,Night,2022,4,20,Wednesday,160
+681,09-12-2022,Frankie,Fastfood,50,9,450,Online,Mrs.,Night,2022,12,9,Friday,450
+682,11-10-2022,Aalopuri,Fastfood,20,14,280,Online,Mr.,Midnight,2022,10,11,Tuesday,280
+683,12-08-2022,Frankie,Fastfood,50,15,750,Cash,Mr.,Midnight,2022,8,12,Friday,750
+684,18-09-2022,Vadapav,Fastfood,20,5,100,Cash,Mr.,Afternoon,2022,9,18,Sunday,100
+685,20-05-2022,Aalopuri,Fastfood,20,3,60,Cash,Mrs.,Afternoon,2022,5,20,Friday,60
+686,25-11-2022,Cold coffee,Beverages,40,5,200,Cash,Mr.,Afternoon,2022,11,25,Friday,200
+687,18-12-2022,Vadapav,Fastfood,20,10,200,Cash,Mrs.,Midnight,2022,12,18,Sunday,200
+688,14-05-2022,Frankie,Fastfood,50,5,250,Online,Mr.,Afternoon,2022,5,14,Saturday,250
+689,13-08-2022,Vadapav,Fastfood,20,6,120,Cash,Mrs.,Afternoon,2022,8,13,Saturday,120
+690,05-10-2022,Vadapav,Fastfood,20,9,180,Cash,Mrs.,Night,2022,10,5,Wednesday,180
+691,01-04-2022,Sandwich,Fastfood,60,7,420,Cash,Mrs.,Evening,2022,4,1,Friday,420
+692,13-01-2023,Frankie,Fastfood,50,14,700,Online,Mr.,Afternoon,2023,1,13,Friday,700
+693,29-11-2022,Sugarcane juice,Beverages,25,13,325,Online,Mrs.,Midnight,2022,11,29,Tuesday,325
+694,22-04-2022,Panipuri,Fastfood,20,14,280,Cash,Mr.,Midnight,2022,4,22,Friday,280
+695,24-08-2022,Panipuri,Fastfood,20,10,200,Online,Mrs.,Midnight,2022,8,24,Wednesday,200
+696,23-02-2023,Sugarcane juice,Beverages,25,3,75,Online,Mrs.,Evening,2023,2,23,Thursday,75
+697,05-05-2022,Sugarcane juice,Beverages,25,5,125,Cash,Mr.,Midnight,2022,5,5,Thursday,125
+698,26-11-2022,Panipuri,Fastfood,20,10,200,Online,Mr.,Night,2022,11,26,Saturday,200
+699,09-09-2022,Cold coffee,Beverages,40,1,40,Online,Mr.,Evening,2022,9,9,Friday,40
+700,15-11-2022,Frankie,Fastfood,50,6,300,Cash,Mrs.,Evening,2022,11,15,Tuesday,300
+701,19-07-2022,Sugarcane juice,Beverages,25,14,350,Online,Mrs.,Evening,2022,7,19,Tuesday,350
+702,25-03-2023,Cold coffee,Beverages,40,13,520,Cash,Mrs.,Afternoon,2023,3,25,Saturday,520
+703,01-11-2022,Panipuri,Fastfood,20,10,200,Online,Mrs.,Afternoon,2022,11,1,Tuesday,200
+704,14-08-2022,Sandwich,Fastfood,60,1,60,Online,Mrs.,Evening,2022,8,14,Sunday,60
+705,07-10-2022,Sandwich,Fastfood,60,6,360,Online,Mr.,Evening,2022,10,7,Friday,360
+706,05-02-2023,Frankie,Fastfood,50,8,400,Online,Mr.,Night,2023,2,5,Sunday,400
+707,16-12-2022,Panipuri,Fastfood,20,2,40,Online,Mr.,Night,2022,12,16,Friday,40
+708,15-03-2023,Sandwich,Fastfood,60,5,300,Cash,Mrs.,Midnight,2023,3,15,Wednesday,300
+709,22-02-2023,Cold coffee,Beverages,40,6,240,Cash,Mr.,Morning,2023,2,22,Wednesday,240
+710,15-03-2023,Sandwich,Fastfood,60,15,900,Cash,Mr.,Night,2023,3,15,Wednesday,900
+711,30-10-2022,Aalopuri,Fastfood,20,3,60,Cash,Mr.,Afternoon,2022,10,30,Sunday,60
+712,17-12-2022,Vadapav,Fastfood,20,3,60,Online,Mrs.,Midnight,2022,12,17,Saturday,60
+713,02-12-2022,Sugarcane juice,Beverages,25,14,350,Online,Mrs.,Morning,2022,12,2,Friday,350
+714,14-12-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mr.,Afternoon,2022,12,14,Wednesday,350
+715,12-04-2022,Sandwich,Fastfood,60,1,60,Online,Mr.,Morning,2022,4,12,Tuesday,60
+716,03-12-2022,Panipuri,Fastfood,20,9,180,Cash,Mrs.,Midnight,2022,12,3,Saturday,180
+717,11-10-2022,Sugarcane juice,Beverages,25,15,375,Cash,Mrs.,Evening,2022,10,11,Tuesday,375
+718,28-12-2022,Aalopuri,Fastfood,20,2,40,Online,Mr.,Afternoon,2022,12,28,Wednesday,40
+719,09-05-2022,Vadapav,Fastfood,20,15,300,Cash,Mrs.,Midnight,2022,5,9,Monday,300
+720,10-05-2022,Frankie,Fastfood,50,14,700,Cash,Mrs.,Morning,2022,5,10,Tuesday,700
+721,13-08-2022,Panipuri,Fastfood,20,12,240,Cash,Mr.,Afternoon,2022,8,13,Saturday,240
+722,14-09-2022,Vadapav,Fastfood,20,15,300,Cash,Mr.,Midnight,2022,9,14,Wednesday,300
+723,16-02-2023,Cold coffee,Beverages,40,10,400,Online,Mr.,Evening,2023,2,16,Thursday,400
+724,27-06-2022,Frankie,Fastfood,50,10,500,Cash,Mrs.,Night,2022,6,27,Monday,500
+725,04-07-2022,Vadapav,Fastfood,20,6,120,Online,Mrs.,Afternoon,2022,7,4,Monday,120
+726,11-09-2022,Panipuri,Fastfood,20,1,20,Online,Mr.,Morning,2022,9,11,Sunday,20
+727,25-08-2022,Aalopuri,Fastfood,20,5,100,Cash,Mrs.,Midnight,2022,8,25,Thursday,100
+728,03-08-2022,Vadapav,Fastfood,20,1,20,Online,Mr.,Midnight,2022,8,3,Wednesday,20
+729,24-11-2022,Sandwich,Fastfood,60,7,420,Cash,Mr.,Night,2022,11,24,Thursday,420
+730,28-06-2022,Frankie,Fastfood,50,13,650,Cash,Mrs.,Afternoon,2022,6,28,Tuesday,650
+731,09-03-2023,Frankie,Fastfood,50,10,500,Cash,Mrs.,Afternoon,2023,3,9,Thursday,500
+732,13-06-2022,Panipuri,Fastfood,20,7,140,Cash,Mrs.,Midnight,2022,6,13,Monday,140
+733,03-02-2023,Frankie,Fastfood,50,10,500,Cash,Mr.,Evening,2023,2,3,Friday,500
+734,07-10-2022,Frankie,Fastfood,50,7,350,Cash,Mr.,Evening,2022,10,7,Friday,350
+735,10-08-2022,Panipuri,Fastfood,20,11,220,Cash,Mr.,Morning,2022,8,10,Wednesday,220
+736,25-09-2022,Panipuri,Fastfood,20,13,260,Cash,Mr.,Afternoon,2022,9,25,Sunday,260
+737,20-09-2022,Frankie,Fastfood,50,13,650,Online,Mrs.,Night,2022,9,20,Tuesday,650
+738,01-03-2023,Sandwich,Fastfood,60,4,240,Online,Mrs.,Morning,2023,3,1,Wednesday,240
+739,06-06-2022,Aalopuri,Fastfood,20,11,220,Online,Mr.,Night,2022,6,6,Monday,220
+740,30-07-2022,Aalopuri,Fastfood,20,9,180,Cash,Mr.,Midnight,2022,7,30,Saturday,180
+741,16-07-2022,Aalopuri,Fastfood,20,5,100,Online,Mr.,Afternoon,2022,7,16,Saturday,100
+742,18-11-2022,Panipuri,Fastfood,20,14,280,Online,Mr.,Night,2022,11,18,Friday,280
+743,09-11-2022,Panipuri,Fastfood,20,1,20,Cash,Mr.,Morning,2022,11,9,Wednesday,20
+744,25-06-2022,Frankie,Fastfood,50,10,500,Cash,Mrs.,Morning,2022,6,25,Saturday,500
+745,11-09-2022,Aalopuri,Fastfood,20,2,40,Online,Mr.,Evening,2022,9,11,Sunday,40
+746,05-08-2022,Sugarcane juice,Beverages,25,5,125,Online,Mrs.,Midnight,2022,8,5,Friday,125
+747,14-01-2023,Cold coffee,Beverages,40,3,120,Cash,Mrs.,Midnight,2023,1,14,Saturday,120
+748,20-09-2022,Sandwich,Fastfood,60,14,840,Cash,Mrs.,Night,2022,9,20,Tuesday,840
+749,31-08-2022,Vadapav,Fastfood,20,11,220,Cash,Mr.,Morning,2022,8,31,Wednesday,220
+750,01-02-2023,Frankie,Fastfood,50,1,50,Online,Mr.,Evening,2023,2,1,Wednesday,50
+751,16-09-2022,Vadapav,Fastfood,20,2,40,Cash,Mr.,Afternoon,2022,9,16,Friday,40
+752,04-06-2022,Panipuri,Fastfood,20,2,40,Online,Mrs.,Morning,2022,6,4,Saturday,40
+753,26-06-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mr.,Midnight,2022,6,26,Sunday,25
+754,29-12-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mrs.,Evening,2022,12,29,Thursday,350
+755,02-01-2023,Aalopuri,Fastfood,20,12,240,Cash,Mrs.,Night,2023,1,2,Monday,240
+756,21-10-2022,Sugarcane juice,Beverages,25,10,250,Online,Mrs.,Morning,2022,10,21,Friday,250
+757,25-12-2022,Sugarcane juice,Beverages,25,11,275,Online,Mr.,Morning,2022,12,25,Sunday,275
+758,25-09-2022,Vadapav,Fastfood,20,3,60,Cash,Mrs.,Evening,2022,9,25,Sunday,60
+759,25-12-2022,Sugarcane juice,Beverages,25,13,325,Online,Mr.,Midnight,2022,12,25,Sunday,325
+760,14-11-2022,Sugarcane juice,Beverages,25,1,25,Online,Mrs.,Evening,2022,11,14,Monday,25
+761,12-11-2022,Sandwich,Fastfood,60,3,180,Online,Mrs.,Midnight,2022,11,12,Saturday,180
+762,09-04-2022,Vadapav,Fastfood,20,12,240,Online,Mrs.,Midnight,2022,4,9,Saturday,240
+763,04-07-2022,Vadapav,Fastfood,20,14,280,Online,Mrs.,Night,2022,7,4,Monday,280
+764,14-02-2023,Sandwich,Fastfood,60,7,420,Cash,Mrs.,Night,2023,2,14,Tuesday,420
+765,15-06-2022,Sandwich,Fastfood,60,13,780,Cash,Mr.,Night,2022,6,15,Wednesday,780
+766,19-06-2022,Sandwich,Fastfood,60,10,600,Online,Mrs.,Morning,2022,6,19,Sunday,600
+767,26-02-2023,Frankie,Fastfood,50,8,400,Cash,Mrs.,Afternoon,2023,2,26,Sunday,400
+768,12-01-2023,Sandwich,Fastfood,60,14,840,Cash,Mr.,Afternoon,2023,1,12,Thursday,840
+769,07-06-2022,Frankie,Fastfood,50,8,400,Cash,Mr.,Morning,2022,6,7,Tuesday,400
+770,22-02-2023,Aalopuri,Fastfood,20,8,160,Cash,Mrs.,Morning,2023,2,22,Wednesday,160
+771,15-08-2022,Panipuri,Fastfood,20,5,100,Online,Mrs.,Midnight,2022,8,15,Monday,100
+772,20-03-2023,Cold coffee,Beverages,40,9,360,Cash,Mr.,Evening,2023,3,20,Monday,360
+773,14-08-2022,Cold coffee,Beverages,40,7,280,Online,Mr.,Afternoon,2022,8,14,Sunday,280
+774,15-03-2023,Vadapav,Fastfood,20,1,20,Online,Mrs.,Night,2023,3,15,Wednesday,20
+775,27-03-2023,Sandwich,Fastfood,60,6,360,Cash,Mr.,Night,2023,3,27,Monday,360
+776,07-02-2023,Frankie,Fastfood,50,10,500,Cash,Mr.,Midnight,2023,2,7,Tuesday,500
+777,23-10-2022,Panipuri,Fastfood,20,13,260,Cash,Mr.,Morning,2022,10,23,Sunday,260
+778,11-06-2022,Frankie,Fastfood,50,13,650,Cash,Mr.,Evening,2022,6,11,Saturday,650
+779,16-01-2023,Sandwich,Fastfood,60,13,780,Cash,Mr.,Night,2023,1,16,Monday,780
+780,27-11-2022,Sugarcane juice,Beverages,25,13,325,Online,Mrs.,Afternoon,2022,11,27,Sunday,325
+781,27-05-2022,Aalopuri,Fastfood,20,10,200,Online,Mr.,Midnight,2022,5,27,Friday,200
+782,16-12-2022,Aalopuri,Fastfood,20,5,100,Online,Mr.,Night,2022,12,16,Friday,100
+783,29-04-2022,Aalopuri,Fastfood,20,8,160,Cash,Mr.,Morning,2022,4,29,Friday,160
+784,09-07-2022,Vadapav,Fastfood,20,8,160,Cash,Mrs.,Morning,2022,7,9,Saturday,160
+785,07-12-2022,Aalopuri,Fastfood,20,2,40,Online,Mr.,Afternoon,2022,12,7,Wednesday,40
+786,13-03-2023,Sandwich,Fastfood,60,14,840,Online,Mrs.,Night,2023,3,13,Monday,840
+787,25-03-2023,Aalopuri,Fastfood,20,2,40,Cash,Mrs.,Afternoon,2023,3,25,Saturday,40
+788,13-08-2022,Sugarcane juice,Beverages,25,7,175,Online,Mr.,Afternoon,2022,8,13,Saturday,175
+789,03-08-2022,Sugarcane juice,Beverages,25,7,175,Cash,Mr.,Morning,2022,8,3,Wednesday,175
+790,20-07-2022,Panipuri,Fastfood,20,3,60,Cash,Mrs.,Evening,2022,7,20,Wednesday,60
+791,07-04-2022,Vadapav,Fastfood,20,3,60,Cash,Mr.,Midnight,2022,4,7,Thursday,60
+792,25-02-2023,Vadapav,Fastfood,20,2,40,Cash,Mrs.,Morning,2023,2,25,Saturday,40
+793,30-08-2022,Sandwich,Fastfood,60,6,360,Cash,Mrs.,Night,2022,8,30,Tuesday,360
+794,02-10-2022,Sugarcane juice,Beverages,25,5,125,Online,Mr.,Afternoon,2022,10,2,Sunday,125
+795,10-01-2023,Vadapav,Fastfood,20,9,180,Cash,Mr.,Evening,2023,1,10,Tuesday,180
+796,25-06-2022,Sugarcane juice,Beverages,25,14,350,Online,Mr.,Night,2022,6,25,Saturday,350
+797,26-11-2022,Cold coffee,Beverages,40,11,440,Cash,Mr.,Night,2022,11,26,Saturday,440
+798,22-05-2022,Frankie,Fastfood,50,12,600,Cash,Mr.,Night,2022,5,22,Sunday,600
+799,11-01-2023,Panipuri,Fastfood,20,1,20,Online,Mrs.,Night,2023,1,11,Wednesday,20
+800,06-11-2022,Cold coffee,Beverages,40,14,560,Cash,Mr.,Night,2022,11,6,Sunday,560
+801,28-04-2022,Aalopuri,Fastfood,20,7,140,Cash,Mrs.,Evening,2022,4,28,Thursday,140
+802,23-01-2023,Sandwich,Fastfood,60,7,420,Online,Mrs.,Afternoon,2023,1,23,Monday,420
+803,27-08-2022,Vadapav,Fastfood,20,5,100,Online,Mr.,Night,2022,8,27,Saturday,100
+804,11-10-2022,Cold coffee,Beverages,40,12,480,Online,Mrs.,Night,2022,10,11,Tuesday,480
+805,08-05-2022,Sugarcane juice,Beverages,25,1,25,Online,Mr.,Afternoon,2022,5,8,Sunday,25
+806,23-05-2022,Vadapav,Fastfood,20,3,60,Online,Mr.,Evening,2022,5,23,Monday,60
+807,13-06-2022,Frankie,Fastfood,50,1,50,Online,Mrs.,Midnight,2022,6,13,Monday,50
+808,21-09-2022,Panipuri,Fastfood,20,1,20,Online,Mr.,Morning,2022,9,21,Wednesday,20
+809,12-12-2022,Panipuri,Fastfood,20,10,200,Online,Mr.,Evening,2022,12,12,Monday,200
+810,27-12-2022,Vadapav,Fastfood,20,3,60,Online,Mr.,Morning,2022,12,27,Tuesday,60
+811,02-03-2023,Aalopuri,Fastfood,20,13,260,Cash,Mr.,Afternoon,2023,3,2,Thursday,260
+812,08-08-2022,Panipuri,Fastfood,20,5,100,Cash,Mr.,Afternoon,2022,8,8,Monday,100
+813,13-10-2022,Panipuri,Fastfood,20,10,200,Online,Mr.,Afternoon,2022,10,13,Thursday,200
+814,05-10-2022,Vadapav,Fastfood,20,13,260,Cash,Mrs.,Midnight,2022,10,5,Wednesday,260
+815,20-04-2022,Cold coffee,Beverages,40,12,480,Online,Mrs.,Afternoon,2022,4,20,Wednesday,480
+816,11-01-2023,Sugarcane juice,Beverages,25,11,275,Cash,Mr.,Morning,2023,1,11,Wednesday,275
+817,21-05-2022,Aalopuri,Fastfood,20,12,240,Cash,Mrs.,Evening,2022,5,21,Saturday,240
+818,28-02-2023,Frankie,Fastfood,50,6,300,Cash,Mr.,Night,2023,2,28,Tuesday,300
+819,12-10-2022,Vadapav,Fastfood,20,10,200,Cash,Mr.,Evening,2022,10,12,Wednesday,200
+820,24-02-2023,Aalopuri,Fastfood,20,3,60,Cash,Mr.,Midnight,2023,2,24,Friday,60
+821,24-07-2022,Aalopuri,Fastfood,20,12,240,Cash,Mrs.,Midnight,2022,7,24,Sunday,240
+822,17-06-2022,Panipuri,Fastfood,20,12,240,Online,Mr.,Morning,2022,6,17,Friday,240
+823,13-02-2023,Panipuri,Fastfood,20,11,220,Online,Mr.,Midnight,2023,2,13,Monday,220
+824,18-01-2023,Vadapav,Fastfood,20,2,40,Online,Mrs.,Evening,2023,1,18,Wednesday,40
+825,30-10-2022,Panipuri,Fastfood,20,14,280,Cash,Mrs.,Morning,2022,10,30,Sunday,280
+826,02-12-2022,Sandwich,Fastfood,60,15,900,Cash,Mrs.,Night,2022,12,2,Friday,900
+827,06-01-2023,Sandwich,Fastfood,60,12,720,Cash,Mr.,Midnight,2023,1,6,Friday,720
+828,18-08-2022,Panipuri,Fastfood,20,6,120,Cash,Mr.,Evening,2022,8,18,Thursday,120
+829,19-09-2022,Cold coffee,Beverages,40,6,240,Cash,Mr.,Night,2022,9,19,Monday,240
+830,28-11-2022,Cold coffee,Beverages,40,9,360,Cash,Mr.,Night,2022,11,28,Monday,360
+831,01-08-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Morning,2022,8,1,Monday,250
+832,06-06-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mr.,Morning,2022,6,6,Monday,100
+833,01-09-2022,Panipuri,Fastfood,20,2,40,Online,Mrs.,Evening,2022,9,1,Thursday,40
+834,25-05-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mr.,Evening,2022,5,25,Wednesday,350
+835,27-09-2022,Sugarcane juice,Beverages,25,7,175,Online,Mr.,Afternoon,2022,9,27,Tuesday,175
+836,31-08-2022,Vadapav,Fastfood,20,2,40,Cash,Mrs.,Midnight,2022,8,31,Wednesday,40
+837,19-05-2022,Aalopuri,Fastfood,20,7,140,Cash,Mr.,Midnight,2022,5,19,Thursday,140
+838,31-07-2022,Cold coffee,Beverages,40,9,360,Online,Mrs.,Morning,2022,7,31,Sunday,360
+839,08-05-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mrs.,Afternoon,2022,5,8,Sunday,100
+840,18-02-2023,Cold coffee,Beverages,40,15,600,Cash,Mrs.,Midnight,2023,2,18,Saturday,600
+841,03-02-2023,Vadapav,Fastfood,20,9,180,Cash,Mr.,Night,2023,2,3,Friday,180
+842,25-05-2022,Panipuri,Fastfood,20,2,40,Cash,Mrs.,Evening,2022,5,25,Wednesday,40
+843,04-07-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mrs.,Morning,2022,7,4,Monday,25
+844,04-05-2022,Sugarcane juice,Beverages,25,13,325,Cash,Mr.,Morning,2022,5,4,Wednesday,325
+845,01-07-2022,Cold coffee,Beverages,40,6,240,Online,Mrs.,Evening,2022,7,1,Friday,240
+846,20-04-2022,Aalopuri,Fastfood,20,5,100,Online,Mr.,Afternoon,2022,4,20,Wednesday,100
+847,14-08-2022,Panipuri,Fastfood,20,11,220,Online,Mr.,Midnight,2022,8,14,Sunday,220
+848,10-11-2022,Frankie,Fastfood,50,9,450,Cash,Mr.,Night,2022,11,10,Thursday,450
+849,03-11-2022,Cold coffee,Beverages,40,10,400,Cash,Mrs.,Night,2022,11,3,Thursday,400
+850,20-08-2022,Vadapav,Fastfood,20,3,60,Online,Mrs.,Afternoon,2022,8,20,Saturday,60
+851,28-01-2023,Aalopuri,Fastfood,20,15,300,Online,Mrs.,Night,2023,1,28,Saturday,300
+852,05-05-2022,Sugarcane juice,Beverages,25,8,200,Online,Mr.,Night,2022,5,5,Thursday,200
+853,17-02-2023,Cold coffee,Beverages,40,3,120,Online,Mrs.,Midnight,2023,2,17,Friday,120
+854,14-10-2022,Cold coffee,Beverages,40,14,560,Online,Mrs.,Night,2022,10,14,Friday,560
+855,23-10-2022,Vadapav,Fastfood,20,5,100,Online,Mr.,Evening,2022,10,23,Sunday,100
+856,04-05-2022,Aalopuri,Fastfood,20,11,220,Cash,Mrs.,Night,2022,5,4,Wednesday,220
+857,08-11-2022,Sugarcane juice,Beverages,25,14,350,Online,Mrs.,Evening,2022,11,8,Tuesday,350
+858,22-11-2022,Cold coffee,Beverages,40,9,360,Cash,Mr.,Evening,2022,11,22,Tuesday,360
+859,08-10-2022,Sandwich,Fastfood,60,11,660,Cash,Mrs.,Midnight,2022,10,8,Saturday,660
+860,16-07-2022,Cold coffee,Beverages,40,5,200,Cash,Mr.,Night,2022,7,16,Saturday,200
+861,24-01-2023,Sugarcane juice,Beverages,25,8,200,Cash,Mrs.,Night,2023,1,24,Tuesday,200
+862,10-03-2023,Frankie,Fastfood,50,7,350,Online,Mr.,Night,2023,3,10,Friday,350
+863,08-09-2022,Frankie,Fastfood,50,9,450,Online,Mr.,Night,2022,9,8,Thursday,450
+864,20-08-2022,Cold coffee,Beverages,40,9,360,Online,Mr.,Morning,2022,8,20,Saturday,360
+865,23-01-2023,Sugarcane juice,Beverages,25,6,150,Cash,Mrs.,Night,2023,1,23,Monday,150
+866,13-08-2022,Frankie,Fastfood,50,10,500,Online,Mr.,Midnight,2022,8,13,Saturday,500
+867,26-01-2023,Frankie,Fastfood,50,15,750,Cash,Mr.,Midnight,2023,1,26,Thursday,750
+868,17-08-2022,Aalopuri,Fastfood,20,13,260,Cash,Mrs.,Evening,2022,8,17,Wednesday,260
+869,26-06-2022,Panipuri,Fastfood,20,9,180,Online,Mr.,Midnight,2022,6,26,Sunday,180
+870,31-10-2022,Cold coffee,Beverages,40,5,200,Online,Mrs.,Afternoon,2022,10,31,Monday,200
+871,07-12-2022,Vadapav,Fastfood,20,14,280,Online,Mrs.,Evening,2022,12,7,Wednesday,280
+872,14-07-2022,Sandwich,Fastfood,60,12,720,Cash,Mr.,Afternoon,2022,7,14,Thursday,720
+873,09-05-2022,Sugarcane juice,Beverages,25,1,25,Online,Mr.,Night,2022,5,9,Monday,25
+874,09-05-2022,Cold coffee,Beverages,40,4,160,Cash,Mr.,Midnight,2022,5,9,Monday,160
+875,05-08-2022,Vadapav,Fastfood,20,15,300,Cash,Mr.,Evening,2022,8,5,Friday,300
+876,10-06-2022,Cold coffee,Beverages,40,8,320,Online,Mrs.,Evening,2022,6,10,Friday,320
+877,27-10-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mrs.,Afternoon,2022,10,27,Thursday,350
+878,12-08-2022,Sandwich,Fastfood,60,6,360,Online,Mr.,Evening,2022,8,12,Friday,360
+879,06-11-2022,Cold coffee,Beverages,40,9,360,Cash,Mrs.,Evening,2022,11,6,Sunday,360
+880,25-06-2022,Sugarcane juice,Beverages,25,5,125,Cash,Mrs.,Morning,2022,6,25,Saturday,125
+881,25-05-2022,Sandwich,Fastfood,60,2,120,Cash,Mr.,Midnight,2022,5,25,Wednesday,120
+882,23-04-2022,Panipuri,Fastfood,20,9,180,Online,Mr.,Morning,2022,4,23,Saturday,180
+883,24-08-2022,Aalopuri,Fastfood,20,5,100,Online,Mrs.,Midnight,2022,8,24,Wednesday,100
+884,01-03-2023,Vadapav,Fastfood,20,12,240,Online,Mr.,Night,2023,3,1,Wednesday,240
+885,16-10-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mr.,Evening,2022,10,16,Sunday,100
+886,21-07-2022,Sugarcane juice,Beverages,25,4,100,Cash,Mrs.,Night,2022,7,21,Thursday,100
+887,24-10-2022,Aalopuri,Fastfood,20,3,60,Cash,Mr.,Morning,2022,10,24,Monday,60
+888,05-09-2022,Vadapav,Fastfood,20,8,160,Cash,Mr.,Evening,2022,9,5,Monday,160
+889,12-04-2022,Vadapav,Fastfood,20,10,200,Online,Mr.,Midnight,2022,4,12,Tuesday,200
+890,03-03-2023,Sugarcane juice,Beverages,25,5,125,Cash,Mrs.,Morning,2023,3,3,Friday,125
+891,27-12-2022,Cold coffee,Beverages,40,11,440,Cash,Mr.,Midnight,2022,12,27,Tuesday,440
+892,14-07-2022,Sugarcane juice,Beverages,25,7,175,Online,Mrs.,Evening,2022,7,14,Thursday,175
+893,13-07-2022,Sugarcane juice,Beverages,25,12,300,Cash,Mrs.,Afternoon,2022,7,13,Wednesday,300
+894,19-03-2023,Sandwich,Fastfood,60,15,900,Cash,Mr.,Morning,2023,3,19,Sunday,900
+895,03-01-2023,Sugarcane juice,Beverages,25,11,275,Cash,Mr.,Afternoon,2023,1,3,Tuesday,275
+896,30-10-2022,Aalopuri,Fastfood,20,13,260,Cash,Mr.,Night,2022,10,30,Sunday,260
+897,22-08-2022,Aalopuri,Fastfood,20,6,120,Online,Mr.,Morning,2022,8,22,Monday,120
+898,02-03-2023,Frankie,Fastfood,50,8,400,Cash,Mr.,Afternoon,2023,3,2,Thursday,400
+899,24-01-2023,Aalopuri,Fastfood,20,7,140,Cash,Mr.,Midnight,2023,1,24,Tuesday,140
+900,07-12-2022,Sugarcane juice,Beverages,25,9,225,Online,Mr.,Afternoon,2022,12,7,Wednesday,225
+901,24-12-2022,Vadapav,Fastfood,20,7,140,Online,Mrs.,Morning,2022,12,24,Saturday,140
+902,23-11-2022,Frankie,Fastfood,50,4,200,Online,Mr.,Afternoon,2022,11,23,Wednesday,200
+903,01-01-2023,Aalopuri,Fastfood,20,15,300,Online,Mr.,Night,2023,1,1,Sunday,300
+904,12-03-2023,Aalopuri,Fastfood,20,4,80,Cash,Mrs.,Midnight,2023,3,12,Sunday,80
+905,13-12-2022,Frankie,Fastfood,50,15,750,Cash,Mrs.,Midnight,2022,12,13,Tuesday,750
+906,04-04-2022,Sandwich,Fastfood,60,15,900,Cash,Mr.,Afternoon,2022,4,4,Monday,900
+907,19-10-2022,Cold coffee,Beverages,40,4,160,Cash,Mrs.,Midnight,2022,10,19,Wednesday,160
+908,06-03-2023,Sandwich,Fastfood,60,7,420,Cash,Mrs.,Night,2023,3,6,Monday,420
+909,21-02-2023,Cold coffee,Beverages,40,12,480,Online,Mrs.,Morning,2023,2,21,Tuesday,480
+910,09-10-2022,Panipuri,Fastfood,20,1,20,Cash,Mrs.,Afternoon,2022,10,9,Sunday,20
+911,09-04-2022,Sandwich,Fastfood,60,1,60,Cash,Mr.,Evening,2022,4,9,Saturday,60
+912,17-09-2022,Aalopuri,Fastfood,20,6,120,Cash,Mr.,Evening,2022,9,17,Saturday,120
+913,15-02-2023,Frankie,Fastfood,50,15,750,Online,Mr.,Evening,2023,2,15,Wednesday,750
+914,01-03-2023,Sandwich,Fastfood,60,14,840,Cash,Mr.,Night,2023,3,1,Wednesday,840
+915,07-10-2022,Cold coffee,Beverages,40,7,280,Online,Mr.,Afternoon,2022,10,7,Friday,280
+916,17-11-2022,Cold coffee,Beverages,40,15,600,Online,Mrs.,Afternoon,2022,11,17,Thursday,600
+917,15-05-2022,Vadapav,Fastfood,20,15,300,Online,Mr.,Evening,2022,5,15,Sunday,300
+918,12-11-2022,Panipuri,Fastfood,20,6,120,Cash,Mr.,Evening,2022,11,12,Saturday,120
+919,03-01-2023,Vadapav,Fastfood,20,8,160,Online,Mrs.,Evening,2023,1,3,Tuesday,160
+920,12-07-2022,Frankie,Fastfood,50,13,650,Online,Mr.,Evening,2022,7,12,Tuesday,650
+921,21-09-2022,Vadapav,Fastfood,20,14,280,Cash,Mr.,Midnight,2022,9,21,Wednesday,280
+922,13-06-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Evening,2022,6,13,Monday,250
+923,30-05-2022,Cold coffee,Beverages,40,3,120,Online,Mr.,Morning,2022,5,30,Monday,120
+924,17-12-2022,Panipuri,Fastfood,20,14,280,Cash,Mr.,Afternoon,2022,12,17,Saturday,280
+925,10-04-2022,Frankie,Fastfood,50,4,200,Online,Mrs.,Afternoon,2022,4,10,Sunday,200
+926,27-02-2023,Frankie,Fastfood,50,15,750,Cash,Mrs.,Afternoon,2023,2,27,Monday,750
+927,02-12-2022,Cold coffee,Beverages,40,6,240,Cash,Mrs.,Evening,2022,12,2,Friday,240
+928,07-04-2022,Sandwich,Fastfood,60,11,660,Online,Mr.,Evening,2022,4,7,Thursday,660
+929,06-06-2022,Frankie,Fastfood,50,9,450,Online,Mrs.,Night,2022,6,6,Monday,450
+930,27-11-2022,Sugarcane juice,Beverages,25,10,250,Online,Mr.,Night,2022,11,27,Sunday,250
+931,26-06-2022,Aalopuri,Fastfood,20,15,300,Cash,Mr.,Afternoon,2022,6,26,Sunday,300
+932,18-10-2022,Sandwich,Fastfood,60,9,540,Online,Mr.,Afternoon,2022,10,18,Tuesday,540
+933,21-01-2023,Sugarcane juice,Beverages,25,15,375,Online,Mrs.,Afternoon,2023,1,21,Saturday,375
+934,19-09-2022,Cold coffee,Beverages,40,4,160,Cash,Mrs.,Afternoon,2022,9,19,Monday,160
+935,17-02-2023,Sandwich,Fastfood,60,12,720,Cash,Mr.,Midnight,2023,2,17,Friday,720
+936,10-08-2022,Panipuri,Fastfood,20,2,40,Cash,Mr.,Midnight,2022,8,10,Wednesday,40
+937,22-06-2022,Panipuri,Fastfood,20,4,80,Cash,Mr.,Night,2022,6,22,Wednesday,80
+938,10-08-2022,Sugarcane juice,Beverages,25,14,350,Cash,Mr.,Evening,2022,8,10,Wednesday,350
+939,19-02-2023,Vadapav,Fastfood,20,15,300,Online,Mr.,Midnight,2023,2,19,Sunday,300
+940,07-02-2023,Sugarcane juice,Beverages,25,14,350,Online,Mrs.,Midnight,2023,2,7,Tuesday,350
+941,10-02-2023,Cold coffee,Beverages,40,10,400,Online,Mrs.,Morning,2023,2,10,Friday,400
+942,20-07-2022,Frankie,Fastfood,50,6,300,Cash,Mr.,Night,2022,7,20,Wednesday,300
+943,30-06-2022,Vadapav,Fastfood,20,6,120,Cash,Mrs.,Night,2022,6,30,Thursday,120
+944,12-05-2022,Aalopuri,Fastfood,20,2,40,Cash,Mr.,Midnight,2022,5,12,Thursday,40
+945,15-05-2022,Cold coffee,Beverages,40,2,80,Online,Mrs.,Afternoon,2022,5,15,Sunday,80
+946,21-02-2023,Sandwich,Fastfood,60,8,480,Cash,Mr.,Midnight,2023,2,21,Tuesday,480
+947,16-08-2022,Aalopuri,Fastfood,20,11,220,Online,Mr.,Night,2022,8,16,Tuesday,220
+948,16-01-2023,Sandwich,Fastfood,60,10,600,Online,Mr.,Evening,2023,1,16,Monday,600
+949,07-01-2023,Panipuri,Fastfood,20,1,20,Cash,Mrs.,Evening,2023,1,7,Saturday,20
+950,25-09-2022,Frankie,Fastfood,50,6,300,Online,Mrs.,Evening,2022,9,25,Sunday,300
+951,11-11-2022,Panipuri,Fastfood,20,11,220,Cash,Mrs.,Afternoon,2022,11,11,Friday,220
+952,24-09-2022,Aalopuri,Fastfood,20,14,280,Cash,Mrs.,Evening,2022,9,24,Saturday,280
+953,10-11-2022,Sandwich,Fastfood,60,2,120,Online,Mrs.,Afternoon,2022,11,10,Thursday,120
+954,31-01-2023,Aalopuri,Fastfood,20,3,60,Cash,Mrs.,Midnight,2023,1,31,Tuesday,60
+955,27-01-2023,Sugarcane juice,Beverages,25,7,175,Online,Mr.,Afternoon,2023,1,27,Friday,175
+956,30-04-2022,Frankie,Fastfood,50,13,650,Online,Mr.,Morning,2022,4,30,Saturday,650
+957,08-02-2023,Panipuri,Fastfood,20,3,60,Online,Mrs.,Midnight,2023,2,8,Wednesday,60
+958,22-05-2022,Sandwich,Fastfood,60,11,660,Online,Mrs.,Night,2022,5,22,Sunday,660
+959,28-11-2022,Vadapav,Fastfood,20,8,160,Online,Mrs.,Midnight,2022,11,28,Monday,160
+960,12-08-2022,Sugarcane juice,Beverages,25,15,375,Online,Mrs.,Evening,2022,8,12,Friday,375
+961,14-03-2023,Frankie,Fastfood,50,13,650,Cash,Mr.,Night,2023,3,14,Tuesday,650
+962,18-05-2022,Frankie,Fastfood,50,13,650,Online,Mrs.,Afternoon,2022,5,18,Wednesday,650
+963,05-10-2022,Vadapav,Fastfood,20,6,120,Cash,Mrs.,Morning,2022,10,5,Wednesday,120
+964,07-05-2022,Cold coffee,Beverages,40,8,320,Cash,Mr.,Evening,2022,5,7,Saturday,320
+965,08-10-2022,Frankie,Fastfood,50,5,250,Online,Mrs.,Night,2022,10,8,Saturday,250
+966,19-03-2023,Panipuri,Fastfood,20,11,220,Online,Mrs.,Morning,2023,3,19,Sunday,220
+967,29-06-2022,Cold coffee,Beverages,40,14,560,Cash,Mr.,Afternoon,2022,6,29,Wednesday,560
+968,09-08-2022,Cold coffee,Beverages,40,15,600,Cash,Mrs.,Morning,2022,8,9,Tuesday,600
+969,06-11-2022,Cold coffee,Beverages,40,11,440,Cash,Mr.,Morning,2022,11,6,Sunday,440
+970,21-11-2022,Aalopuri,Fastfood,20,5,100,Online,Mrs.,Afternoon,2022,11,21,Monday,100
+971,02-10-2022,Frankie,Fastfood,50,2,100,Cash,Mrs.,Morning,2022,10,2,Sunday,100
+972,11-03-2023,Aalopuri,Fastfood,20,1,20,Cash,Mrs.,Afternoon,2023,3,11,Saturday,20
+973,07-06-2022,Sugarcane juice,Beverages,25,1,25,Cash,Mrs.,Morning,2022,6,7,Tuesday,25
+974,28-01-2023,Vadapav,Fastfood,20,13,260,Online,Mr.,Afternoon,2023,1,28,Saturday,260
+975,15-01-2023,Aalopuri,Fastfood,20,1,20,Cash,Mr.,Midnight,2023,1,15,Sunday,20
+976,17-04-2022,Sugarcane juice,Beverages,25,11,275,Cash,Mrs.,Morning,2022,4,17,Sunday,275
+977,05-01-2023,Aalopuri,Fastfood,20,1,20,Cash,Mr.,Evening,2023,1,5,Thursday,20
+978,08-10-2022,Frankie,Fastfood,50,2,100,Online,Mr.,Night,2022,10,8,Saturday,100
+979,21-05-2022,Aalopuri,Fastfood,20,13,260,Cash,Mrs.,Midnight,2022,5,21,Saturday,260
+980,20-06-2022,Vadapav,Fastfood,20,9,180,Online,Mr.,Morning,2022,6,20,Monday,180
+981,22-01-2023,Panipuri,Fastfood,20,15,300,Online,Mr.,Midnight,2023,1,22,Sunday,300
+982,30-03-2023,Sugarcane juice,Beverages,25,14,350,Cash,Mrs.,Night,2023,3,30,Thursday,350
+983,17-03-2023,Cold coffee,Beverages,40,10,400,Cash,Mrs.,Night,2023,3,17,Friday,400
+984,07-01-2023,Frankie,Fastfood,50,3,150,Cash,Mr.,Afternoon,2023,1,7,Saturday,150
+985,14-06-2022,Frankie,Fastfood,50,1,50,Cash,Mrs.,Afternoon,2022,6,14,Tuesday,50
+986,30-04-2022,Sugarcane juice,Beverages,25,13,325,Online,Mr.,Night,2022,4,30,Saturday,325
+987,04-01-2023,Vadapav,Fastfood,20,3,60,Cash,Mrs.,Evening,2023,1,4,Wednesday,60
+988,03-01-2023,Frankie,Fastfood,50,13,650,Cash,Mrs.,Night,2023,1,3,Tuesday,650
+989,11-10-2022,Cold coffee,Beverages,40,13,520,Cash,Mr.,Afternoon,2022,10,11,Tuesday,520
+990,24-11-2022,Vadapav,Fastfood,20,10,200,Online,Mrs.,Morning,2022,11,24,Thursday,200
+991,18-01-2023,Sandwich,Fastfood,60,7,420,Cash,Mrs.,Night,2023,1,18,Wednesday,420
+992,21-10-2022,Sandwich,Fastfood,60,5,300,Cash,Mr.,Morning,2022,10,21,Friday,300
+993,17-07-2022,Frankie,Fastfood,50,3,150,Online,Mrs.,Night,2022,7,17,Sunday,150
+994,01-11-2022,Panipuri,Fastfood,20,2,40,Online,Mrs.,Evening,2022,11,1,Tuesday,40
+995,18-06-2022,Sugarcane juice,Beverages,25,1,25,Online,Mr.,Night,2022,6,18,Saturday,25
+996,19-03-2023,Frankie,Fastfood,50,10,500,Online,Mrs.,Evening,2023,3,19,Sunday,500
+997,20-09-2022,Sandwich,Fastfood,60,7,420,Online,Mr.,Evening,2022,9,20,Tuesday,420
+998,26-01-2023,Sandwich,Fastfood,60,13,780,Online,Mr.,Evening,2023,1,26,Thursday,780
+999,27-08-2022,Panipuri,Fastfood,20,5,100,Online,Mrs.,Afternoon,2022,8,27,Saturday,100
+1000,29-05-2022,Aalopuri,Fastfood,20,3,60,Online,Mrs.,Midnight,2022,5,29,Sunday,60
